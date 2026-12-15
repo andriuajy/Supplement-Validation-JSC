@@ -1,14 +1,14 @@
-# Validation supplement for peer review
+# Data, code and validation records
 
 **Manuscript:** *Repetition and Contestation in Multisource Evidence of a Land Acquisition Conflict: An Evidence-Linked Knowledge Graph Approach*, submitted to the *Journal of Social Computing*.
 
-**Confidential.** This supplement is provided for peer review only. Please do not redistribute it.
+This repository holds the materials behind the manuscript: the ontology, knowledge graph, dataset and pipeline code, and the de-identified records that reproduce the validation figures. It contains no text from the source documents and no names of persons. On acceptance, it will be archived in Zenodo with a DOI.
 
-## What this supplement is
+## Contents
 
-This supplement has two parts.
+The repository has two parts.
 
-1. `00_public_release/`: the ontology, knowledge graph, knowledge-based dataset and pipeline code. The authors will deposit this folder unchanged in a public repository (Zenodo, CC BY 4.0 for data and MIT for code) on acceptance. Until then it is provided here for review. See `00_public_release/README.md`.
+1. `00_public_release/`: the ontology, knowledge graph, knowledge-based dataset and pipeline code. Data are released under CC BY 4.0 and code under the MIT License. See `00_public_release/README.md`.
 2. Folders `01`–`05`: the records behind the validation figures in the manuscript, so that reviewers can recompute them:
 
 - screening agreement;
@@ -17,7 +17,7 @@ This supplement has two parts.
 - claim attribution and verified conflicting claims;
 - the practitioner evaluation.
 
-The supplement contains no text from the source documents and no names of persons. Records are identified only by codes (cluster, risk instance, segment, candidate and participant IDs), which also appear in `00_public_release/`. All column names, codes and categories are in English. Section, table and figure numbers refer to the manuscript.
+The repository contains no text from the source documents and no names of persons. Records are identified only by codes (cluster, risk instance, segment, candidate and participant IDs), which also appear in `00_public_release/`. All column names, codes and categories are in English. Section, table and figure numbers refer to the manuscript.
 
 ## How to check the figures
 
@@ -27,7 +27,7 @@ From this folder, run:
 python reproduce_validation.py
 ```
 
-It needs Python 3.8 or later, pandas, numpy and scipy. It prints every figure listed in the table below, computed from the files in this supplement. The output matches the manuscript.
+It needs Python 3.8 or later, pandas, numpy and scipy. It prints every figure listed in the table below, computed from the files in this repository. The output matches the manuscript.
 
 | Figure in the manuscript | Section | File |
 |---|---|---|
@@ -107,8 +107,12 @@ The representative sentences and competing-claim texts are left out of the graph
 
 Tasks (Section 2.8): Task 1, identify who made which claims; Task 2, trace the supporting passages; Task 3, identify the information that still required verification and why. Participants are identified by code only. Their profile is summarised in Section 2.8.
 
+## Licences
+
+The records in folders `01`–`05` are released under CC BY 4.0, like the data in `00_public_release/` (see `00_public_release/LICENSE-DATA.txt`); the scripts are released under the MIT License (see `00_public_release/LICENSE-CODE.txt`).
+
 ## Available from the corresponding author on request
-The following records contain excerpts of copyrighted news or names of quoted persons and are not included here:
+The following records contain excerpts of copyrighted news or names of quoted persons and are not included in this repository:
 
 - the source sentences behind the recall sample, the attribution sample and the conflict verification notes;
 - the candidate records with claim attribution;
