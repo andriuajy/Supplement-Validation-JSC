@@ -1,0 +1,192 @@
+risk_instance_id,risk_event,source_categories,claims_provenance,proposed_initial_rules,proposed_revised_rules,proposed_for_verification,verified_conflicting_claims
+RI-KL-00005,Clash or arrest; Protest,news media; court decision,MEDIA(286);CSO(29);GOV(29);RES(9),Yes,Yes,Yes,Yes
+RI-KL-00011,Clash or arrest,news media,MEDIA(1);RES(1),Yes,No,Yes,No
+RI-KL-00012,Formal objection,news media,MEDIA(1);CSO(1),Yes,No,Yes,No
+RI-KL-00015,Clash or arrest,news media,RES(6);MEDIA(4);GOV(2),Yes,Yes,Yes,No
+RI-KL-00020,Clash or arrest,civil-society report; news media,MEDIA(4298);GOV(770);CSO(701);RES(120);LEG(9),Yes,Yes,Yes,Yes
+RI-KL-00031,Clash or arrest,news media,MEDIA(282);CSO(80);GOV(15);RES(10);LEG(1),Yes,Yes,Yes,Yes
+RI-KL-00034,Clash or arrest,news media,MEDIA(2);RES(2),No,No,No,No
+RI-KL-00035,Clash or arrest,news media,MEDIA(20);CSO(2);RES(1),Yes,No,Yes,No
+RI-KL-00041,Clash or arrest,news media,MEDIA(24);CSO(2);LEG(1),Yes,No,Yes,No
+RI-KL-00042,Clash or arrest; Protest,news media,MEDIA(6),No,No,No,No
+RI-KL-00050,Clash or arrest,news media,MEDIA(3),No,No,No,No
+RI-KL-00053,Open conflict,news media,MEDIA(4),No,No,No,No
+RI-KL-00057,Protest,news media,MEDIA(11);RES(1),Yes,No,Yes,Yes
+RI-KL-00065,Clash or arrest,news media,MEDIA(2),No,No,No,No
+RI-KL-00067,Open conflict,news media,MEDIA(2),No,No,No,No
+RI-KL-00072,Clash or arrest,news media,MEDIA(7);RES(2),Yes,No,Yes,No
+RI-KL-00073,Clash or arrest,news media,MEDIA(2),No,No,No,No
+RI-KL-00110,Clash or arrest,news media,MEDIA(10);GOV(1),Yes,No,Yes,No
+RI-KL-00116,Lawsuit,news media,MEDIA(1);JUD(1);CSO(1),Yes,Yes,Yes,Yes
+RI-KL-00118,Lawsuit,news media,MEDIA(8),Yes,No,Yes,No
+RI-KL-00120,Lawsuit,news media; court decision,MEDIA(4);JUD(3);RES(1),Yes,Yes,Yes,No
+RI-KL-00122,Lawsuit,news media; court decision,JUD(16);MEDIA(13);RES(10);GOV(5);CSO(2),Yes,Yes,Yes,No
+RI-KL-00124,Lawsuit,news media,MEDIA(13);RES(3);CSO(1),Yes,No,Yes,Yes
+RI-KL-00126,Lawsuit,news media,MEDIA(9);GOV(2),Yes,No,Yes,No
+RI-KL-00128,Lawsuit,news media; court decision,MEDIA(56);GOV(10);JUD(2);CSO(2);RES(1),Yes,Yes,Yes,Yes
+RI-KL-00129,Lawsuit,news media,MEDIA(23);RES(5);CSO(5);JUD(1),Yes,Yes,Yes,Yes
+RI-KL-00132,Lawsuit,news media,MEDIA(9);GOV(7);JUD(1),Yes,No,Yes,No
+RI-KL-00133,Lawsuit,news media,MEDIA(2),No,No,No,No
+RI-KL-00135,Lawsuit,news media,MEDIA(6);JUD(1),Yes,No,Yes,No
+RI-KL-00142,Lawsuit,news media,MEDIA(322);GOV(93);CSO(34);JUD(11);RES(7);LEG(1),Yes,Yes,Yes,No
+RI-KL-00143,Lawsuit,news media,GOV(3),No,No,No,No
+RI-KL-00146,Lawsuit,news media,MEDIA(5),No,No,No,No
+RI-KL-00147,Lawsuit,news media,MEDIA(29);CSO(4);RES(2);JUD(2);GOV(1),Yes,Yes,Yes,Yes
+RI-KL-00148,Lawsuit,news media,MEDIA(30);GOV(3);CSO(1),Yes,Yes,Yes,No
+RI-KL-00149,Lawsuit,news media,MEDIA(10);GOV(1),Yes,No,Yes,No
+RI-KL-00150,Formal objection,news media; primary institutional record,GOV(2);MEDIA(1),No,No,No,No
+RI-KL-00152,Lawsuit,news media,MEDIA(6);CSO(2);RES(2);JUD(1),Yes,Yes,Yes,Yes
+RI-KL-00154,Lawsuit,news media,MEDIA(49);CSO(12);RES(7),Yes,No,Yes,Yes
+RI-KL-00160,Lawsuit,news media,MEDIA(7);CSO(2),Yes,No,Yes,No
+RI-KL-00161,Lawsuit,news media,MEDIA(3),No,No,No,No
+RI-KL-00163,Lawsuit,news media,CSO(2);MEDIA(1),Yes,No,Yes,Yes
+RI-KL-00164,Lawsuit,news media,MEDIA(4);RES(3),No,No,No,No
+RI-KL-00172,Lawsuit,news media,MEDIA(4),No,No,No,No
+RI-KL-00173,Lawsuit,news media,MEDIA(17);CSO(9);RES(4),Yes,No,Yes,No
+RI-KL-00175,Open conflict,news media,GOV(1);RES(1),Yes,Yes,Yes,No
+RI-KL-00176,Lawsuit,news media,MEDIA(2),No,No,No,No
+RI-KL-00178,Lawsuit,news media,MEDIA(5);JUD(3),No,No,No,No
+RI-KL-00183,Lawsuit,news media,MEDIA(3),No,No,No,No
+RI-KL-00184,Clash or arrest,news media,MEDIA(3);GOV(1),No,No,No,No
+RI-KL-00185,Lawsuit,civil-society report; news media,MEDIA(40);GOV(7);RES(4);CSO(3),Yes,Yes,Yes,No
+RI-KL-00188,Formal objection,court decision,RES(3),Yes,No,Yes,Yes
+RI-KL-00189,Lawsuit,news media; court decision,MEDIA(3);JUD(2),Yes,No,Yes,No
+RI-KL-00191,Formal objection,news media,RES(2);GOV(1),Yes,Yes,Yes,No
+RI-KL-00192,Formal objection,news media,MEDIA(3),Yes,No,Yes,No
+RI-KL-00196,Formal objection,court decision,JUD(29);RES(13),Yes,Yes,Yes,No
+RI-KL-00197,Formal objection,court decision,RES(5);JUD(1),No,Yes,Yes,No
+RI-KL-00205,Formal objection,news media,MEDIA(27);CSO(5);RES(3);LEG(1),Yes,No,Yes,No
+RI-KL-00206,Formal objection,news media; primary institutional record,MEDIA(9);GOV(4);CSO(2);RES(1),Yes,Yes,Yes,No
+RI-KL-00208,Formal objection,news media; primary institutional record,GOV(34);MEDIA(4);JUD(1),Yes,No,Yes,Yes
+RI-KL-00211,Formal objection,primary institutional record,GOV(14),No,No,No,No
+RI-KL-00212,Formal objection,news media; primary institutional record,GOV(7);RES(1);MEDIA(1),Yes,Yes,Yes,No
+RI-KL-00213,Open conflict,news media,RES(2),Yes,No,Yes,No
+RI-KL-00216,Formal objection,primary institutional record,GOV(7),No,No,No,No
+RI-KL-00220,Formal objection,primary institutional record,GOV(4),No,No,No,No
+RI-KL-00221,Formal objection,primary institutional record,GOV(3),No,No,No,No
+RI-KL-00224,Formal objection,primary institutional record,GOV(4),No,No,No,No
+RI-KL-00225,Formal objection,news media; primary institutional record,GOV(2);RES(1),Yes,Yes,Yes,No
+RI-KL-00228,Formal objection,primary institutional record,GOV(3),No,No,No,No
+RI-KL-00231,Formal objection,news media,MEDIA(2),No,No,No,No
+RI-KL-00233,Formal objection,news media,MEDIA(6);CSO(5);RES(1),Yes,No,Yes,Yes
+RI-KL-00234,Formal objection,primary institutional record,GOV(11),No,No,No,No
+RI-KL-00235,Formal objection,civil-society report; news media; primary institutional record; court decision,GOV(10);MEDIA(10);CSO(4);JUD(1),No,Yes,Yes,No
+RI-KL-00240,Failed deliberation,news media,MEDIA(3),Yes,No,Yes,No
+RI-KL-00242,Failed deliberation,news media,GOV(2);MEDIA(1),Yes,No,Yes,Yes
+RI-KL-00243,Failed deliberation,court decision,JUD(3),No,No,No,No
+RI-KL-00244,Failed deliberation,news media; primary institutional record,GOV(1);MEDIA(1),No,No,No,No
+RI-KL-00245,Failed deliberation,news media,MEDIA(333);GOV(85);CSO(10);RES(2),Yes,Yes,Yes,No
+RI-KL-00247,Failed deliberation,news media,MEDIA(11);CSO(4);GOV(2),Yes,Yes,Yes,Yes
+RI-KL-00249,Failed deliberation,news media,MEDIA(3),Yes,No,Yes,No
+RI-KL-00250,Failed deliberation,news media,MEDIA(5);RES(1);GOV(1),Yes,Yes,Yes,No
+RI-KL-00251,Failed deliberation,news media,MEDIA(3),Yes,No,Yes,No
+RI-KL-00255,Failed deliberation,news media,MEDIA(3),No,No,No,No
+RI-KL-00257,Failed deliberation,news media; primary institutional record,MEDIA(6);GOV(1),No,No,No,No
+RI-KL-00258,Failed deliberation,news media,MEDIA(3),No,No,No,No
+RI-KL-00259,Failed deliberation,news media,RES(1);MEDIA(1),No,No,No,No
+RI-KL-00260,Failed deliberation,news media,MEDIA(2);RES(1),No,No,No,No
+RI-KL-00263,Failed deliberation,news media,GOV(4);MEDIA(3),Yes,No,Yes,No
+RI-KL-00267,Failed deliberation,news media,MEDIA(4),No,No,No,No
+RI-KL-00268,Failed deliberation,news media,MEDIA(3);CSO(1),Yes,No,Yes,No
+RI-KL-00269,Failed deliberation,news media; primary institutional record,GOV(1);MEDIA(1),No,No,No,No
+RI-KL-00270,Failed deliberation,news media,MEDIA(2),No,No,No,No
+RI-KL-00271,Failed deliberation,news media,MEDIA(3);GOV(1),Yes,No,Yes,No
+RI-KL-00274,Failed deliberation,news media,MEDIA(2),No,No,No,No
+RI-KL-00275,Failed deliberation,news media,MEDIA(14);GOV(4);RES(2);CSO(1),Yes,Yes,Yes,Yes
+RI-KL-00276,Failed deliberation,news media,MEDIA(2),No,No,No,No
+RI-KL-00278,Refusal of compensation,news media,MEDIA(4);CSO(2),No,No,No,No
+RI-KL-00279,Refusal of compensation,news media,CSO(2);MEDIA(1),No,No,No,No
+RI-KL-00281,Refusal of compensation,news media,MEDIA(3),No,No,No,No
+RI-KL-00288,Refusal of compensation,news media,MEDIA(3),No,No,No,No
+RI-KL-00292,Refusal to release land,news media,MEDIA(33);CSO(2);GOV(2);RES(1),Yes,Yes,Yes,No
+RI-KL-00295,Refusal to release land,news media,MEDIA(37);RES(26),Yes,No,Yes,No
+RI-KL-00301,Refusal of land measurement,news media,MEDIA(2),No,No,No,No
+RI-KL-00305,Refusal of land measurement; Protest,news media,MEDIA(67);CSO(10);GOV(5);RES(1),Yes,Yes,Yes,Yes
+RI-KL-00310,Refusal of land measurement,news media,MEDIA(6);RES(1),Yes,No,Yes,No
+RI-KL-00313,Refusal of land measurement,news media,MEDIA(3),No,No,No,No
+RI-KL-00315,Refusal of the project or quarry,news media,MEDIA(3);RES(1);GOV(1),Yes,Yes,Yes,No
+RI-KL-00317,Refusal of the project or quarry,news media,MEDIA(1);RES(1),No,No,No,No
+RI-KL-00319,Refusal of the project or quarry,news media,MEDIA(2);GOV(1),Yes,No,Yes,No
+RI-KL-00321,Refusal of the project or quarry,news media,MEDIA(4);RES(2),No,No,No,No
+RI-KL-00322,Refusal of the project or quarry,news media,MEDIA(5),No,No,No,No
+RI-KL-00323,Refusal of the project or quarry,news media,MEDIA(45);GOV(5);CSO(3),Yes,Yes,Yes,No
+RI-KL-00324,Refusal of the project or quarry,news media,MEDIA(2);GOV(1),No,No,No,No
+RI-KL-00325,Refusal of the project or quarry,news media,MEDIA(2),No,No,No,No
+RI-KL-00326,Refusal of the project or quarry,news media; court decision,MEDIA(3);CSO(2);JUD(2);GOV(1);RES(1),Yes,Yes,Yes,Yes
+RI-KL-00327,Refusal of land measurement,news media,MEDIA(2),No,No,No,No
+RI-KL-00328,Refusal of the project or quarry,news media,MEDIA(5),No,No,No,No
+RI-KL-00329,Refusal of the project or quarry,news media,MEDIA(3),No,No,No,No
+RI-KL-00330,Refusal of the project or quarry,news media,MEDIA(14);GOV(1);CSO(1),Yes,Yes,Yes,No
+RI-KL-00332,Refusal of the project or quarry,news media,MEDIA(41);RES(2);CSO(1);GOV(1),Yes,Yes,Yes,No
+RI-KL-00333,Refusal of the project or quarry,news media,MEDIA(2),No,No,No,No
+RI-KL-00334,Refusal of the project or quarry,news media,MEDIA(886);GOV(104);CSO(65);RES(50);LEG(2),Yes,Yes,Yes,Yes
+RI-KL-00338,Refusal of the project or quarry,news media,MEDIA(100);CSO(17);RES(12);GOV(3),Yes,Yes,Yes,Yes
+RI-KL-00339,Refusal of the project or quarry,news media,MEDIA(34);RES(10);GOV(1),Yes,Yes,Yes,No
+RI-KL-00341,Refusal of the project or quarry,news media,MEDIA(13);RES(3),No,No,No,No
+RI-KL-00342,Refusal of the project or quarry,news media,MEDIA(39);CSO(2);RES(2);GOV(1),Yes,Yes,Yes,No
+RI-KL-00343,Refusal of the project or quarry,news media,MEDIA(18);GOV(3),Yes,No,Yes,No
+RI-KL-00344,Refusal of the project or quarry,news media,MEDIA(5);RES(1),No,No,No,No
+RI-KL-00346,Refusal of the project or quarry,news media,MEDIA(4),No,No,No,No
+RI-KL-00347,Refusal of the project or quarry,news media,CSO(2);GOV(1),Yes,Yes,Yes,No
+RI-KL-00348,Refusal of the project or quarry,news media,MEDIA(14);RES(9);GOV(2),Yes,Yes,Yes,No
+RI-KL-00349,Refusal of the project or quarry,news media,MEDIA(43);RES(4);LEG(3);CSO(1);GOV(1),Yes,Yes,Yes,Yes
+RI-KL-00352,Refusal of the project or quarry,news media,RES(3);MEDIA(1),Yes,No,Yes,No
+RI-KL-00355,Refusal of the project or quarry,news media,MEDIA(6),No,No,No,No
+RI-KL-00356,Refusal of the project or quarry,news media,MEDIA(3),No,No,No,No
+RI-KL-00357,Lawsuit,news media,MEDIA(2),No,No,No,No
+RI-KL-00359,Refusal of the project or quarry,news media,MEDIA(2),No,No,No,No
+RI-KL-00361,Refusal of the project or quarry,news media,MEDIA(3),Yes,No,Yes,No
+RI-KL-00364,Refusal of the project or quarry,news media,MEDIA(7),Yes,No,Yes,No
+RI-KL-00366,Refusal of the project or quarry,news media,MEDIA(25);RES(4);CSO(1),Yes,No,Yes,No
+RI-KL-00367,Refusal of the project or quarry,news media,MEDIA(27);RES(6),Yes,No,Yes,No
+RI-KL-00369,Refusal of the project or quarry,news media,CSO(4);MEDIA(3);RES(1),Yes,No,Yes,No
+RI-KL-00370,Refusal of the project or quarry,news media,MEDIA(2),No,No,No,No
+RI-KL-00371,Refusal of the project or quarry,news media,MEDIA(11);RES(5),Yes,No,Yes,No
+RI-KL-00372,Refusal of the project or quarry,news media,MEDIA(4);RES(2);CSO(1),No,No,No,No
+RI-KL-00373,Refusal of the project or quarry,news media,MEDIA(13);RES(5);GOV(3),Yes,Yes,Yes,No
+RI-KL-00375,Refusal of the project or quarry,news media,MEDIA(5),No,No,No,No
+RI-KL-00376,Refusal of the project or quarry,news media,MEDIA(7);CSO(2);RES(1),No,No,No,No
+RI-KL-00378,Refusal of the project or quarry,news media,MEDIA(6),Yes,No,Yes,No
+RI-KL-00381,Refusal of the project or quarry,news media,MEDIA(8);GOV(4);RES(3),Yes,Yes,Yes,Yes
+RI-KL-00382,Refusal of the project or quarry,news media,MEDIA(5);GOV(2),No,No,No,No
+RI-KL-00383,Refusal of the project or quarry,news media,MEDIA(12);RES(5),Yes,No,Yes,Yes
+RI-KL-00385,Refusal of the project or quarry,news media,MEDIA(11),No,No,No,No
+RI-KL-00386,Refusal of the project or quarry,news media,MEDIA(6);RES(3);GOV(1),Yes,Yes,Yes,No
+RI-KL-00387,Refusal of the project or quarry,news media,MEDIA(3),Yes,No,Yes,No
+RI-KL-00388,Refusal of compensation,news media,MEDIA(2),No,No,No,No
+RI-KL-00390,Refusal of the project or quarry,news media,MEDIA(16);RES(2);CSO(1);GOV(1),Yes,Yes,Yes,No
+RI-KL-00391,Clash or arrest,news media,MEDIA(4);RES(1),Yes,No,Yes,No
+RI-KL-00393,Open conflict,news media,MEDIA(4);CSO(1);RES(1),Yes,No,Yes,No
+RI-KL-00395,Refusal of the project or quarry,news media,GOV(12);MEDIA(9),Yes,No,Yes,No
+RI-KL-00399,Refusal of compensation,news media,CSO(2);MEDIA(1),Yes,No,Yes,Yes
+RI-KL-00403,Refusal of the project or quarry,news media,MEDIA(2),No,No,No,No
+RI-KL-00410,Refusal of the project or quarry,civil-society report; news media,MEDIA(86);RES(5);CSO(5);GOV(2),Yes,Yes,Yes,No
+RI-KL-00426,Protest,news media,MEDIA(2);RES(1),No,No,No,No
+RI-KL-00429,Protest,news media,MEDIA(2);RES(1),No,No,No,No
+RI-KL-00434,Lawsuit,news media,MEDIA(2),No,No,No,No
+RI-KL-00438,Protest,news media,MEDIA(4),Yes,No,Yes,Yes
+RI-KL-00444,Protest,news media,MEDIA(9);RES(1),Yes,No,Yes,No
+RI-KL-00445,Protest,news media,MEDIA(3),No,No,No,No
+RI-KL-00447,Protest,news media,MEDIA(8),No,No,No,No
+RI-KL-00449,Process disruption,news media,MEDIA(385);CSO(39);GOV(21);RES(11),Yes,Yes,Yes,No
+RI-KL-00456,Protest,news media,MEDIA(51);CSO(5);RES(1);GOV(1),Yes,Yes,Yes,Yes
+RI-KL-00459,Protest,news media,MEDIA(87);CSO(1);RES(1),No,No,No,No
+RI-KL-00460,Protest,news media,MEDIA(7);GOV(3);CSO(1),Yes,Yes,Yes,No
+RI-KL-00464,Protest,news media,CSO(2);MEDIA(1),No,No,No,No
+RI-KL-00466,Protest,news media,MEDIA(9);RES(1),Yes,No,Yes,No
+RI-KL-00467,Protest,news media,MEDIA(6);GOV(5);CSO(3),Yes,Yes,Yes,Yes
+RI-KL-00468,Protest,news media,MEDIA(2);GOV(1);RES(1),Yes,Yes,Yes,No
+RI-KL-00469,Protest,news media,MEDIA(15);RES(4);GOV(1),Yes,Yes,Yes,No
+RI-KL-00472,Formal objection,news media,MEDIA(8);GOV(2),Yes,No,Yes,No
+RI-KL-00473,Refusal of the project or quarry,news media,MEDIA(4),Yes,No,Yes,No
+RI-KL-00475,Formal objection,news media,MEDIA(2),No,No,No,No
+RI-KL-00477,Protest,news media,MEDIA(6),No,No,No,No
+RI-KL-00480,Refusal of the project or quarry,news media,MEDIA(8),Yes,No,Yes,No
+RI-KL-00484,Formal objection,news media,CSO(2);MEDIA(1),No,No,No,No
+RI-KL-00485,Protest,news media,MEDIA(4);RES(3);GOV(1);CSO(1),No,Yes,Yes,No
+RI-KL-00490,Protest,news media,MEDIA(9),Yes,No,Yes,Yes
+RI-KL-00492,Protest,news media,MEDIA(8);RES(1),No,No,No,No
+RI-KL-00494,Protest,news media,MEDIA(4),Yes,No,Yes,No
+RI-KL-00495,Protest,news media,MEDIA(6),No,No,No,No
+RI-KL-00506,Refusal of the project or quarry,news media,MEDIA(4),No,No,No,No
+RI-KL-00514,Protest,civil-society report; news media,MEDIA(35);CSO(11);RES(2);GOV(1),Yes,Yes,Yes,No

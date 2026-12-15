@@ -1,0 +1,226 @@
+cluster_id,risk_event,n_documents,n_source_categories,source_categories,rule_based_suggestion,consensus_decision,merged_into_cluster,risk_instance_id
+KL-00020,Clash or arrest,1863,1,news media,Conditional Pass,Pass,,RI-KL-00020
+KL-00334,Refusal of the project or quarry,750,1,news media,Conditional Pass,Pass,,RI-KL-00334
+KL-00245,Failed deliberation,328,1,news media,Conditional Pass,Pass,,RI-KL-00245
+KL-00449,Protest,327,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00449
+KL-00142,Lawsuit,236,1,news media,Conditional Pass,Pass,,RI-KL-00142
+KL-00031,Clash or arrest,153,1,news media,Conditional Pass,Pass,,RI-KL-00031
+KL-00111,Clash or arrest,151,2,civil-society report; news media,Pass,Pass,KL-00020,RI-KL-00020
+KL-00005,Clash or arrest,111,1,news media,Conditional Pass,Pass,,RI-KL-00005
+KL-00338,Refusal of the project or quarry,74,1,news media,Conditional Pass,Pass,,RI-KL-00338
+KL-00305,Refusal of land measurement,72,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00305
+KL-00410,Refusal of the project or quarry,70,2,civil-society report; news media,Pass,Conditional Pass,,RI-KL-00410
+KL-00427,Protest,45,1,news media,Conditional Pass,Pass,KL-00005,RI-KL-00005
+KL-00459,Protest,42,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00459
+KL-00332,Refusal of the project or quarry,42,1,news media,Conditional Pass,Pass,,RI-KL-00332
+KL-00349,Refusal of the project or quarry,40,1,news media,Conditional Pass,Pass,,RI-KL-00349
+KL-00323,Refusal of the project or quarry,38,1,news media,Conditional Pass,Pass,,RI-KL-00323
+KL-00292,Refusal to release land,38,1,news media,Conditional Pass,Pass,,RI-KL-00292
+KL-00456,Protest,34,1,news media,Conditional Pass,Pass,,RI-KL-00456
+KL-00342,Refusal of the project or quarry,31,1,news media,Conditional Pass,Pass,,RI-KL-00342
+KL-00205,Formal objection,31,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00205
+KL-00128,Lawsuit,29,2,news media; court decision,Pass,Pass,,RI-KL-00128
+KL-00514,Protest,29,2,civil-society report; news media,Pass,Conditional Pass,,RI-KL-00514
+KL-00339,Refusal of the project or quarry,28,1,news media,Conditional Pass,Pass,,RI-KL-00339
+KL-00185,Lawsuit,27,2,civil-society report; news media,Pass,Conditional Pass,,RI-KL-00185
+KL-00148,Lawsuit,27,1,news media,Conditional Pass,Pass,,RI-KL-00148
+KL-00208,Formal objection,26,2,news media; primary institutional record,Pass,Conditional Pass,,RI-KL-00208
+KL-00154,Lawsuit,23,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00154
+KL-00295,Refusal to release land,22,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00295
+KL-00474,Protest,20,1,news media,Conditional Pass,Conditional Pass,KL-00295,RI-KL-00295
+KL-00275,Failed deliberation,18,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00275
+KL-00367,Refusal of the project or quarry,17,1,news media,Conditional Pass,Pass,,RI-KL-00367
+KL-00041,Clash or arrest,17,1,news media,Conditional Pass,Pass,,RI-KL-00041
+KL-00235,Formal objection,16,4,civil-society report; news media; primary institutional record; court decision,Pass,Conditional Pass,,RI-KL-00235
+KL-00247,Failed deliberation,16,1,news media,Conditional Pass,Pass,,RI-KL-00247
+KL-00366,Refusal of the project or quarry,15,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00366
+KL-00395,Refusal of the project or quarry,15,1,news media,Conditional Pass,Pass,,RI-KL-00395
+KL-00122,Lawsuit,14,2,news media; court decision,Pass,Pass,,RI-KL-00122
+KL-00035,Clash or arrest,14,1,news media,Conditional Pass,Pass,,RI-KL-00035
+KL-00469,Protest,14,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00469
+KL-00206,Formal objection,14,2,news media; primary institutional record,Pass,Conditional Pass,,RI-KL-00206
+KL-00330,Refusal of the project or quarry,13,1,news media,Conditional Pass,Pass,,RI-KL-00330
+KL-00147,Lawsuit,12,1,news media,Conditional Pass,Pass,,RI-KL-00147
+KL-00018,Clash or arrest,12,1,news media,Conditional Pass,Conditional Pass,KL-00020,RI-KL-00020
+KL-00132,Lawsuit,12,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00132
+KL-00371,Refusal of the project or quarry,12,1,news media,Conditional Pass,Pass,,RI-KL-00371
+KL-00343,Refusal of the project or quarry,11,1,news media,Conditional Pass,Pass,,RI-KL-00343
+KL-00348,Refusal of the project or quarry,10,1,news media,Conditional Pass,Pass,,RI-KL-00348
+KL-00390,Refusal of the project or quarry,10,1,news media,Conditional Pass,Pass,,RI-KL-00390
+KL-00124,Lawsuit,10,1,news media,Conditional Pass,Pass,,RI-KL-00124
+KL-00032,Clash or arrest,10,1,news media,Conditional Pass,Pass,KL-00020,RI-KL-00020
+KL-00211,Formal objection,10,1,primary institutional record,Conditional Pass,Conditional Pass,,RI-KL-00211
+KL-00383,Refusal of the project or quarry,9,1,news media,Conditional Pass,Pass,,RI-KL-00383
+KL-00037,Clash or arrest,9,1,news media,Conditional Pass,Conditional Pass,KL-00020,RI-KL-00020
+KL-00129,Lawsuit,8,1,news media,Conditional Pass,Pass,,RI-KL-00129
+KL-00373,Refusal of the project or quarry,8,1,news media,Conditional Pass,Pass,,RI-KL-00373
+KL-00381,Refusal of the project or quarry,8,1,news media,Conditional Pass,Pass,,RI-KL-00381
+KL-00110,Clash or arrest,8,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00110
+KL-00212,Formal objection,8,2,news media; primary institutional record,Pass,Conditional Pass,,RI-KL-00212
+KL-00480,Protest,8,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00480
+KL-00173,Lawsuit,7,1,news media,Conditional Pass,Pass,,RI-KL-00173
+KL-00467,Protest,7,1,news media,Conditional Pass,Pass,,RI-KL-00467
+KL-00057,Clash or arrest,7,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00057
+KL-00233,Formal objection,7,1,news media,Conditional Pass,Pass,,RI-KL-00233
+KL-00376,Refusal of the project or quarry,7,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00376
+KL-00386,Refusal of the project or quarry,7,1,news media,Conditional Pass,Pass,,RI-KL-00386
+KL-00120,Lawsuit,7,2,news media; court decision,Pass,Pass,,RI-KL-00120
+KL-00021,Clash or arrest,7,1,news media,Conditional Pass,Rework,,
+KL-00250,Failed deliberation,7,1,news media,Conditional Pass,Pass,,RI-KL-00250
+KL-00015,Clash or arrest,6,1,news media,Conditional Pass,Pass,,RI-KL-00015
+KL-00126,Lawsuit,6,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00126
+KL-00234,Formal objection,6,1,primary institutional record,Conditional Pass,Pass,,RI-KL-00234
+KL-00385,Refusal of the project or quarry,6,1,news media,Conditional Pass,Pass,,RI-KL-00385
+KL-00490,Protest,6,1,news media,Conditional Pass,Pass,,RI-KL-00490
+KL-00013,Clash or arrest,6,1,news media,Conditional Pass,Conditional Pass,KL-00005,RI-KL-00005
+KL-00310,Refusal of land measurement,6,1,news media,Conditional Pass,Pass,,RI-KL-00310
+KL-00382,Refusal of the project or quarry,6,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00382
+KL-00149,Lawsuit,5,1,news media,Conditional Pass,Pass,,RI-KL-00149
+KL-00460,Protest,5,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00460
+KL-00444,Protest,5,1,news media,Conditional Pass,Pass,,RI-KL-00444
+KL-00466,Protest,5,1,news media,Conditional Pass,Pass,,RI-KL-00466
+KL-00072,Clash or arrest,5,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00072
+KL-00326,Refusal of the project or quarry,5,2,news media; court decision,Pass,Pass,,RI-KL-00326
+KL-00485,Protest,5,1,news media,Conditional Pass,Pass,,RI-KL-00485
+KL-00369,Refusal of the project or quarry,5,1,news media,Conditional Pass,Pass,,RI-KL-00369
+KL-00263,Failed deliberation,5,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00263
+KL-00364,Refusal of the project or quarry,5,1,news media,Conditional Pass,Pass,,RI-KL-00364
+KL-00278,Refusal of compensation,5,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00278
+KL-00344,Refusal of the project or quarry,5,1,news media,Conditional Pass,Pass,,RI-KL-00344
+KL-00477,Protest,5,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00477
+KL-00003,Clash or arrest,4,1,news media,Conditional Pass,Rework,KL-00020,
+KL-00118,Lawsuit,4,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00118
+KL-00178,Lawsuit,4,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00178
+KL-00164,Lawsuit,4,1,news media,Conditional Pass,Pass,,RI-KL-00164
+KL-00216,Formal objection,4,1,primary institutional record,Conditional Pass,Pass,,RI-KL-00216
+KL-00257,Failed deliberation,4,2,news media; primary institutional record,Pass,Pass,,RI-KL-00257
+KL-00372,Refusal of the project or quarry,4,1,news media,Conditional Pass,Pass,,RI-KL-00372
+KL-00355,Refusal of the project or quarry,4,1,news media,Conditional Pass,Pass,,RI-KL-00355
+KL-00393,Refusal of the project or quarry,4,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00393
+KL-00495,Protest,4,1,news media,Conditional Pass,Pass,,RI-KL-00495
+KL-00315,Refusal of the project or quarry,4,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00315
+KL-00391,Refusal of the project or quarry,4,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00391
+KL-00034,Clash or arrest,4,1,news media,Conditional Pass,Pass,,RI-KL-00034
+KL-00098,Clash or arrest,4,1,news media,Conditional Pass,Rework,,
+KL-00104,Clash or arrest,4,1,news media,Conditional Pass,Conditional Pass,KL-00020,RI-KL-00020
+KL-00220,Formal objection,4,1,primary institutional record,Conditional Pass,Conditional Pass,,RI-KL-00220
+KL-00224,Formal objection,4,1,primary institutional record,Conditional Pass,Pass,,RI-KL-00224
+KL-00268,Failed deliberation,4,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00268
+KL-00346,Refusal of the project or quarry,4,1,news media,Conditional Pass,Pass,,RI-KL-00346
+KL-00473,Protest,4,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00473
+KL-00341,Refusal of the project or quarry,3,1,news media,Conditional Pass,Pass,,RI-KL-00341
+KL-00152,Lawsuit,3,1,news media,Conditional Pass,Pass,,RI-KL-00152
+KL-00472,Protest,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00472
+KL-00492,Protest,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00492
+KL-00447,Protest,3,1,news media,Conditional Pass,Pass,,RI-KL-00447
+KL-00321,Refusal of the project or quarry,3,1,news media,Conditional Pass,Pass,,RI-KL-00321
+KL-00146,Lawsuit,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00146
+KL-00322,Refusal of the project or quarry,3,1,news media,Conditional Pass,Pass,,RI-KL-00322
+KL-00375,Refusal of the project or quarry,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00375
+KL-00493,Protest,3,1,news media,Conditional Pass,Rework,,
+KL-00006,Clash or arrest,3,1,news media,Conditional Pass,Conditional Pass,KL-00005,RI-KL-00005
+KL-00053,Clash or arrest,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00053
+KL-00060,Clash or arrest,3,1,news media,Conditional Pass,Rework,,
+KL-00130,Lawsuit,3,1,news media,Conditional Pass,Pass,KL-00128,RI-KL-00128
+KL-00172,Lawsuit,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00172
+KL-00184,Lawsuit,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00184
+KL-00267,Failed deliberation,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00267
+KL-00352,Refusal of the project or quarry,3,1,news media,Conditional Pass,Pass,,RI-KL-00352
+KL-00022,Clash or arrest,3,1,news media,Conditional Pass,Pass,KL-00020,RI-KL-00020
+KL-00063,Clash or arrest,3,1,news media,Conditional Pass,Rework,,
+KL-00079,Clash or arrest,3,1,news media,Conditional Pass,Rework,KL-00020,
+KL-00088,Clash or arrest,3,1,news media,Conditional Pass,Rework,KL-00020,
+KL-00143,Lawsuit,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00143
+KL-00150,Lawsuit,3,2,news media; primary institutional record,Pass,Conditional Pass,,RI-KL-00150
+KL-00163,Lawsuit,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00163
+KL-00191,Formal objection,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00191
+KL-00192,Formal objection,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00192
+KL-00221,Formal objection,3,1,primary institutional record,Conditional Pass,Pass,,RI-KL-00221
+KL-00225,Formal objection,3,2,news media; primary institutional record,Pass,Conditional Pass,,RI-KL-00225
+KL-00228,Formal objection,3,1,primary institutional record,Conditional Pass,Pass,,RI-KL-00228
+KL-00242,Failed deliberation,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00242
+KL-00249,Failed deliberation,3,1,news media,Conditional Pass,Pass,,RI-KL-00249
+KL-00255,Failed deliberation,3,1,news media,Conditional Pass,Pass,,RI-KL-00255
+KL-00258,Failed deliberation,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00258
+KL-00260,Failed deliberation,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00260
+KL-00279,Refusal of compensation,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00279
+KL-00300,Refusal to release land,3,1,news media,Conditional Pass,Conditional Pass,KL-00295,RI-KL-00295
+KL-00313,Refusal of land measurement,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00313
+KL-00319,Refusal of the project or quarry,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00319
+KL-00347,Refusal of the project or quarry,3,1,news media,Conditional Pass,Pass,,RI-KL-00347
+KL-00361,Refusal of the project or quarry,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00361
+KL-00387,Refusal of the project or quarry,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00387
+KL-00399,Refusal of the project or quarry,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00399
+KL-00464,Protest,3,1,news media,Conditional Pass,Conditional Pass,,RI-KL-00464
+KL-00196,Formal objection,2,1,court decision,Rework,Pass,,RI-KL-00196
+KL-00160,Lawsuit,2,1,news media,Rework,Conditional Pass,,RI-KL-00160
+KL-00135,Lawsuit,2,1,news media,Rework,Pass,,RI-KL-00135
+KL-00197,Formal objection,2,1,court decision,Rework,Pass,,RI-KL-00197
+KL-00378,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00378
+KL-00189,Formal objection,2,2,news media; court decision,Pass,Conditional Pass,,RI-KL-00189
+KL-00328,Refusal of the project or quarry,2,1,news media,Rework,Pass,,RI-KL-00328
+KL-00042,Clash or arrest,2,1,news media,Rework,Conditional Pass,,RI-KL-00042
+KL-00271,Failed deliberation,2,1,news media,Rework,Conditional Pass,,RI-KL-00271
+KL-00438,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00438
+KL-00468,Protest,2,1,news media,Rework,Pass,,RI-KL-00468
+KL-00494,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00494
+KL-00506,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00506
+KL-00050,Clash or arrest,2,1,news media,Rework,Conditional Pass,,RI-KL-00050
+KL-00051,Clash or arrest,2,1,news media,Rework,Conditional Pass,KL-00020,RI-KL-00020
+KL-00112,Clash or arrest,2,1,news media,Rework,Conditional Pass,KL-00020,RI-KL-00020
+KL-00116,Lawsuit,2,1,news media,Rework,Pass,,RI-KL-00116
+KL-00127,Lawsuit,2,1,news media,Rework,Conditional Pass,KL-00128,RI-KL-00128
+KL-00161,Lawsuit,2,1,news media,Rework,Conditional Pass,,RI-KL-00161
+KL-00183,Lawsuit,2,1,news media,Rework,Conditional Pass,,RI-KL-00183
+KL-00188,Formal objection,2,1,court decision,Rework,Pass,,RI-KL-00188
+KL-00240,Failed deliberation,2,1,news media,Rework,Conditional Pass,,RI-KL-00240
+KL-00243,Failed deliberation,2,1,court decision,Rework,Conditional Pass,,RI-KL-00243
+KL-00251,Failed deliberation,2,1,news media,Rework,Conditional Pass,,RI-KL-00251
+KL-00281,Refusal of compensation,2,1,news media,Rework,Conditional Pass,,RI-KL-00281
+KL-00288,Refusal of compensation,2,1,news media,Rework,Pass,,RI-KL-00288
+KL-00324,Refusal of the project or quarry,2,1,news media,Rework,Pass,,RI-KL-00324
+KL-00329,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00329
+KL-00356,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00356
+KL-00426,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00426
+KL-00429,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00429
+KL-00445,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00445
+KL-00450,Protest,2,1,news media,Rework,Rework,,
+KL-00484,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00484
+KL-00004,Clash or arrest,2,1,court decision,Rework,Conditional Pass,KL-00005,RI-KL-00005
+KL-00011,Clash or arrest,2,1,news media,Rework,Conditional Pass,,RI-KL-00011
+KL-00012,Clash or arrest,2,1,news media,Rework,Conditional Pass,,RI-KL-00012
+KL-00045,Clash or arrest,2,1,news media,Rework,Rework,,
+KL-00065,Clash or arrest,2,1,news media,Rework,Conditional Pass,,RI-KL-00065
+KL-00067,Clash or arrest,2,1,news media,Rework,Conditional Pass,,RI-KL-00067
+KL-00073,Clash or arrest,2,1,news media,Rework,Conditional Pass,,RI-KL-00073
+KL-00089,Clash or arrest,2,1,news media,Rework,Rework,KL-00020,
+KL-00095,Clash or arrest,2,1,news media,Rework,Rework,,
+KL-00108,Clash or arrest,2,1,news media,Rework,Rework,KL-00005,
+KL-00133,Lawsuit,2,1,news media,Rework,Conditional Pass,,RI-KL-00133
+KL-00174,Lawsuit,2,1,news media,Rework,Rework,,
+KL-00175,Lawsuit,2,1,news media,Rework,Conditional Pass,,RI-KL-00175
+KL-00176,Lawsuit,2,1,news media,Rework,Conditional Pass,,RI-KL-00176
+KL-00213,Formal objection,2,1,news media,Rework,Conditional Pass,,RI-KL-00213
+KL-00231,Formal objection,2,1,news media,Rework,Conditional Pass,,RI-KL-00231
+KL-00244,Failed deliberation,2,2,news media; primary institutional record,Pass,Conditional Pass,,RI-KL-00244
+KL-00259,Failed deliberation,2,1,news media,Rework,Conditional Pass,,RI-KL-00259
+KL-00269,Failed deliberation,2,2,news media; primary institutional record,Pass,Conditional Pass,,RI-KL-00269
+KL-00270,Failed deliberation,2,1,news media,Rework,Conditional Pass,,RI-KL-00270
+KL-00274,Failed deliberation,2,1,news media,Rework,Conditional Pass,,RI-KL-00274
+KL-00276,Failed deliberation,2,1,news media,Rework,Conditional Pass,,RI-KL-00276
+KL-00301,Refusal of land measurement,2,1,news media,Rework,Conditional Pass,,RI-KL-00301
+KL-00317,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00317
+KL-00325,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00325
+KL-00327,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00327
+KL-00333,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00333
+KL-00357,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00357
+KL-00359,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00359
+KL-00370,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00370
+KL-00388,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00388
+KL-00403,Refusal of the project or quarry,2,1,news media,Rework,Conditional Pass,,RI-KL-00403
+KL-00434,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00434
+KL-00463,Protest,2,1,news media,Rework,Conditional Pass,KL-00020,RI-KL-00020
+KL-00471,Protest,2,1,news media,Rework,Conditional Pass,KL-00042,RI-KL-00042
+KL-00475,Protest,2,1,news media,Rework,Conditional Pass,,RI-KL-00475
+KL-00509,Protest,2,1,news media,Rework,Rework,,
+KL-00513,Protest,2,1,news media,Rework,Rework,KL-00474,

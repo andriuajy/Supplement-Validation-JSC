@@ -1,0 +1,7 @@
+The ontology, knowledge graph, data and documentation in this release (all files outside the code/ folder)
+are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 Andri Kristanto, Suyoto, Paulus Mudjihartono, Benyamin L. Sinaga
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by/4.0/

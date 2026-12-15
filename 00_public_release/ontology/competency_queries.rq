@@ -1,0 +1,96 @@
+# SPARQL competency questions (CQ) for risk_knowledge_graph_public.owl / .ttl
+# Namespace of the graph: a local, non-resolvable namespace (http://example.org/risiko-pengadaan-tanah#).
+# Identifiers are in Indonesian; every class and property also carries an English rdfs:label (@en)
+# with the name used in the article.
+#   rk:menyebabkan        = causes
+#   rk:berdampak_pada     = hasImpact
+#   rk:direspons_dengan   = hasResponse
+#   rk:punya_elemen       = hasElement
+#   rk:didukung_evidence  = supportedByEvidence
+#   rk:conflicting_claims = hasConflictingClaims ('Ya' = yes)
+#   rk:jenis_sumber       = sourceCategory
+#   rk:segmen_provenance  = segmentProvenance
+#   rk:validated_by       = screenedBy (P1 = first researcher, P2 = second researcher)
+#   rk:tanggal_validasi   = screeningDate
+# Results listed after each query were obtained with rdflib 7 on the full graph (risk_knowledge_graph_v4.owl);
+# the public release gives the same results.
+
+PREFIX rk:   <http://example.org/risiko-pengadaan-tanah#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ1 - Which risk events occur, with which risk sources and impacts?
+# One row per risk instance and combination of event, source, and impact concepts;
+# source and impact are optional because 14 instances record no risk source.
+SELECT DISTINCT ?ri ?source ?event ?impact WHERE {
+  ?ri a rk:Risk_Instance ; rk:punya_elemen ?e .
+  ?e a ?event . ?event rdfs:subClassOf+ rk:Peristiwa_Risiko .
+  OPTIONAL { ?ri rk:punya_elemen ?s . ?s a ?source . ?source rdfs:subClassOf+ rk:Sumber_Risiko }
+  OPTIONAL { ?ri rk:punya_elemen ?i . ?i a ?impact . ?impact rdfs:subClassOf+ rk:Dampak_Risiko }
+}
+# -> 281 combinations (267 with a recorded risk source)
+
+# CQ2 - Which risk instances contain conflicting claims?
+SELECT (COUNT(DISTINCT ?ri) AS ?n) WHERE {
+  ?ri a rk:Risk_Instance ; rk:conflicting_claims 'Ya' .
+}
+# -> 30
+
+# CQ3 - How many risk instances fall in each event group?
+SELECT ?group (COUNT(DISTINCT ?ri) AS ?n) WHERE {
+  ?ri a rk:Risk_Instance ; rk:punya_elemen ?e .
+  ?e a ?c . ?c rdfs:subClassOf* ?group .
+  ?group rdfs:subClassOf rk:Peristiwa_Risiko .
+} GROUP BY ?group
+# -> 4 groups: PR_Penolakan 67, PR_Keberatan_Sengketa 57, PR_Konflik 44, PR_Gangguan_Proses 24
+#    (RI-KL-00305 belongs to two groups, which is why it is excluded from the dataset of 190)
+
+# CQ4 - Which risk instances with conflicting claims are supported by only one source category?
+SELECT (COUNT(DISTINCT ?ri) AS ?n) WHERE {
+  ?ri a rk:Risk_Instance ; rk:conflicting_claims 'Ya' ; rk:jenis_sumber ?js .
+  FILTER(!CONTAINS(?js, ';'))
+}
+# -> 25 (of 30)
+
+# CQ5 - Which responses are recorded for each event type?
+SELECT ?event ?response WHERE { ?event rk:direspons_dengan ?response . }
+# -> 51 event-response pairs
+
+# CQ6 - From which evidence does a risk instance originate?
+SELECT (COUNT(DISTINCT ?ri) AS ?n) WHERE {
+  ?ri a rk:Risk_Instance ; rk:didukung_evidence ?e ; rk:segmen_provenance ?s .
+}
+# -> 191 (of 191)
+
+# GV - Graph view of a risk instance (Section 3.4; graph_view_scenario_A/B_*.html)
+# Returns, for the two instances used in the practitioner evaluation, the parts of the
+# graph view that the graph holds: the risk chain (source, event, impact), actor and
+# response with their class labels, impact status, location and date, supporting
+# evidence and segments, claim provenance per claim type, verified conflict status,
+# competing claim text, and source categories.
+# The claim holders' names, the content of each claim, the segment texts, and the titles
+# and dates of the news items in the view are not in the graph: they come from
+# the candidate records with claim attribution and the document metadata (available from
+# the corresponding author on request), linked to the graph through the segment and
+# evidence identifiers.
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+SELECT ?ri ?role ?label ?impactStatus ?location ?startDate ?evidence ?segments
+       ?claimProvenance ?conflicting ?competingClaim ?sourceCategories WHERE {
+  VALUES ?ri { rk:RI-KL-00116 rk:RI-KL-00242 }
+  ?ri rk:segmen_provenance ?segments ; rk:claims_provenance ?claimProvenance ;
+      rk:conflicting_claims ?conflicting ; rk:jenis_sumber ?sourceCategories .
+  OPTIONAL { ?ri rk:impact_status ?impactStatus }
+  OPTIONAL { ?ri rk:lokasi ?location }
+  OPTIONAL { ?ri rk:waktu_awal ?startDate }
+  OPTIONAL { ?ri rk:klaim_tandingan ?competingClaim }
+  { ?ri rk:punya_elemen ?e . ?e a ?c . ?c rdfs:label ?label . FILTER(?c != owl:NamedIndividual)
+    FILTER(LANG(?label) = "id")   # use "en" for the English class names of the article
+    BIND(STRBEFORE(STRAFTER(STR(?e), "__"), "__") AS ?role) }
+  UNION { ?ri rk:didukung_evidence ?evidence }
+}
+# In the public release rk:klaim_tandingan is not populated, so ?competingClaim is empty.
+# -> RI-KL-00116: src Nilai ganti kerugian dipersoalkan; evt Gugatan hukum; imp Berlanjut ke proses
+#    hukum/putusan; akt Warga/pihak yang berhak; rsp Konsinyasi ganti kerugian; evidence S-BO-0681,
+#    S-BO-0845; 3 segments; Reported_By_Media(1);Judicial_Statement(1);CSO_Claim(1); conflicting Ya; media
+#    RI-KL-00242: src Nilai ganti kerugian dipersoalkan; evt Musyawarah tidak mencapai kesepakatan;
+#    akt Warga/pihak yang berhak; no impact or response; evidence S-BO-2316, S-BO-4062, S-BO-4089;
+#    3 segments; Agency_Claim(2);Reported_By_Media(1); conflicting Ya; media

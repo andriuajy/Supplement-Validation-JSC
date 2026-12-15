@@ -1,0 +1,306 @@
+screener,cluster_id,priority,K1_semantic_accuracy,K2_source_support,K3_domain_fit,K4_context,K5_consistency_traceability,derived_decision
+P1,KL-00020,A,4,4,4,3,4,Pass
+P1,KL-00334,A,3,4,4,3,3,Pass
+P1,KL-00245,A,3,4,4,3,3,Pass
+P1,KL-00449,A,2,4,3,3,3,Conditional Pass
+P1,KL-00142,A,4,4,4,3,4,Pass
+P1,KL-00031,A,3,4,3,3,3,Pass
+P1,KL-00111,A,4,4,4,3,4,Pass
+P1,KL-00005,A,4,4,4,4,4,Pass
+P1,KL-00338,A,3,4,4,3,3,Pass
+P1,KL-00305,A,2,3,4,2,2,Conditional Pass
+P1,KL-00410,A,4,4,4,2,3,Conditional Pass
+P1,KL-00427,A,3,4,3,3,3,Pass
+P1,KL-00459,A,2,3,3,3,2,Conditional Pass
+P1,KL-00332,A,4,4,4,4,3,Pass
+P1,KL-00349,A,4,4,4,3,3,Pass
+P1,KL-00323,A,4,4,4,4,3,Pass
+P1,KL-00292,A,3,3,4,3,3,Pass
+P1,KL-00456,A,4,3,3,3,3,Pass
+P1,KL-00342,A,4,4,4,4,3,Pass
+P1,KL-00205,A,2,3,4,3,3,Conditional Pass
+P1,KL-00128,A,4,4,4,4,4,Pass
+P1,KL-00514,A,3,4,3,2,3,Conditional Pass
+P1,KL-00339,A,4,4,4,4,3,Pass
+P1,KL-00185,A,3,4,4,2,3,Conditional Pass
+P1,KL-00148,A,4,4,4,4,3,Pass
+P1,KL-00208,A,3,4,4,3,2,Conditional Pass
+P1,KL-00154,A,3,3,4,2,3,Conditional Pass
+P1,KL-00295,A,3,3,4,2,3,Conditional Pass
+P1,KL-00474,A,2,3,3,2,3,Conditional Pass
+P1,KL-00275,A,3,3,4,2,3,Conditional Pass
+P1,KL-00367,A,3,3,4,3,3,Pass
+P1,KL-00041,A,3,3,4,3,3,Pass
+P1,KL-00235,A,3,4,4,2,3,Conditional Pass
+P1,KL-00247,A,3,3,4,3,3,Pass
+P1,KL-00366,A,3,3,3,2,3,Conditional Pass
+P1,KL-00395,A,4,3,4,3,3,Pass
+P1,KL-00122,A,4,4,4,4,4,Pass
+P1,KL-00035,A,3,3,3,3,3,Pass
+P1,KL-00469,A,2,3,4,3,2,Conditional Pass
+P1,KL-00206,A,3,3,4,3,2,Conditional Pass
+P1,KL-00330,A,3,3,4,3,3,Pass
+P1,KL-00147,A,4,4,4,3,4,Pass
+P1,KL-00018,A,3,3,3,2,3,Conditional Pass
+P1,KL-00132,A,2,3,4,3,2,Conditional Pass
+P1,KL-00371,A,4,3,4,3,3,Pass
+P1,KL-00343,A,4,3,4,3,3,Pass
+P1,KL-00348,A,4,3,4,3,3,Pass
+P1,KL-00390,A,4,3,4,3,3,Pass
+P1,KL-00124,A,4,3,4,3,3,Pass
+P1,KL-00032,A,3,3,3,3,3,Pass
+P1,KL-00211,A,3,3,4,3,2,Conditional Pass
+P1,KL-00383,A,3,3,4,3,3,Pass
+P1,KL-00037,A,3,3,3,2,3,Conditional Pass
+P1,KL-00129,A,3,3,4,3,3,Pass
+P1,KL-00373,A,3,3,4,3,3,Pass
+P1,KL-00381,A,3,3,4,3,3,Pass
+P1,KL-00110,A,3,3,3,2,3,Conditional Pass
+P1,KL-00212,A,3,3,4,3,2,Conditional Pass
+P1,KL-00480,A,2,3,3,2,2,Conditional Pass
+P1,KL-00173,A,4,3,4,3,3,Pass
+P1,KL-00467,A,3,3,3,3,3,Pass
+P1,KL-00057,A,2,3,3,3,3,Conditional Pass
+P1,KL-00233,A,3,3,4,3,3,Pass
+P1,KL-00376,A,3,3,4,2,3,Conditional Pass
+P1,KL-00386,A,3,3,4,3,3,Pass
+P1,KL-00120,A,4,4,4,4,4,Pass
+P1,KL-00021,A,1,1,1,1,1,Rework
+P1,KL-00250,A,4,3,4,3,4,Pass
+P1,KL-00015,A,4,3,4,3,4,Pass
+P1,KL-00126,A,2,3,4,3,2,Conditional Pass
+P1,KL-00234,A,3,3,4,3,3,Pass
+P1,KL-00385,A,3,3,4,3,3,Pass
+P1,KL-00490,A,3,3,3,3,3,Pass
+P1,KL-00013,A,2,3,3,2,2,Conditional Pass
+P1,KL-00310,A,3,3,4,3,3,Pass
+P1,KL-00382,A,2,3,3,3,2,Conditional Pass
+P1,KL-00149,A,3,3,3,3,3,Pass
+P1,KL-00460,A,2,3,3,3,2,Conditional Pass
+P1,KL-00444,A,4,3,4,3,3,Pass
+P1,KL-00466,A,3,3,3,3,3,Pass
+P1,KL-00072,A,3,3,3,2,3,Conditional Pass
+P1,KL-00326,A,3,4,4,3,3,Pass
+P1,KL-00485,A,3,3,3,3,3,Pass
+P1,KL-00369,A,3,3,4,3,3,Pass
+P1,KL-00263,A,2,3,4,2,2,Conditional Pass
+P1,KL-00364,A,3,3,4,3,3,Pass
+P1,KL-00278,A,2,3,4,3,3,Conditional Pass
+P1,KL-00344,A,3,3,4,3,3,Pass
+P1,KL-00477,A,2,3,3,3,2,Conditional Pass
+P1,KL-00003,A,3,3,3,1,3,Rework
+P1,KL-00118,A,3,3,4,2,3,Conditional Pass
+P1,KL-00178,A,2,3,4,3,2,Conditional Pass
+P1,KL-00164,A,4,3,4,3,4,Pass
+P1,KL-00216,A,3,4,4,3,3,Pass
+P1,KL-00257,A,4,4,4,3,4,Pass
+P1,KL-00372,A,3,3,4,3,3,Pass
+P1,KL-00355,A,3,3,4,3,3,Pass
+P1,KL-00393,A,2,3,2,3,3,Conditional Pass
+P1,KL-00495,A,3,3,3,3,3,Pass
+P1,KL-00315,A,3,3,4,2,3,Conditional Pass
+P1,KL-00391,A,2,3,3,3,3,Conditional Pass
+P1,KL-00034,A,3,3,3,3,3,Pass
+P1,KL-00098,A,1,2,1,1,1,Rework
+P1,KL-00104,A,3,3,3,2,3,Conditional Pass
+P1,KL-00220,A,4,3,4,2,3,Conditional Pass
+P1,KL-00224,A,3,3,4,3,3,Pass
+P1,KL-00268,A,3,2,4,2,3,Conditional Pass
+P1,KL-00346,A,4,3,4,3,3,Pass
+P1,KL-00473,A,2,3,3,3,3,Conditional Pass
+P1,KL-00341,A,4,3,4,3,3,Pass
+P1,KL-00152,A,4,3,4,3,4,Pass
+P1,KL-00472,A,2,3,3,3,3,Conditional Pass
+P1,KL-00492,A,2,3,3,3,3,Conditional Pass
+P1,KL-00447,A,3,3,3,3,4,Pass
+P1,KL-00321,A,4,3,4,3,3,Pass
+P1,KL-00146,A,2,2,3,3,3,Conditional Pass
+P1,KL-00322,A,3,3,4,3,3,Pass
+P1,KL-00375,A,2,2,3,3,2,Conditional Pass
+P1,KL-00493,A,1,2,2,1,2,Rework
+P1,KL-00006,A,3,3,3,2,3,Conditional Pass
+P1,KL-00053,A,2,2,3,3,3,Conditional Pass
+P1,KL-00060,A,1,1,1,1,1,Rework
+P1,KL-00130,A,3,3,4,3,3,Pass
+P1,KL-00172,A,3,2,3,2,3,Conditional Pass
+P1,KL-00184,A,2,2,3,2,3,Conditional Pass
+P1,KL-00267,A,2,2,3,2,2,Conditional Pass
+P1,KL-00352,A,4,3,4,3,3,Pass
+P1,KL-00022,A,4,3,4,3,3,Pass
+P1,KL-00063,A,1,2,2,2,2,Rework
+P1,KL-00079,A,3,2,3,1,3,Rework
+P1,KL-00088,A,3,2,3,1,3,Rework
+P1,KL-00143,A,2,2,4,3,2,Conditional Pass
+P1,KL-00150,A,2,3,4,3,3,Conditional Pass
+P1,KL-00163,A,3,2,4,3,3,Conditional Pass
+P1,KL-00191,A,3,3,4,3,3,Pass
+P1,KL-00192,A,4,3,4,3,4,Pass
+P1,KL-00221,A,3,3,4,3,3,Pass
+P1,KL-00225,A,3,3,4,3,2,Conditional Pass
+P1,KL-00228,A,3,3,4,3,3,Pass
+P1,KL-00242,A,3,2,4,2,3,Conditional Pass
+P1,KL-00249,A,4,3,4,3,4,Pass
+P1,KL-00255,A,4,3,4,3,3,Pass
+P1,KL-00258,A,2,3,4,3,2,Conditional Pass
+P1,KL-00260,A,2,2,4,3,2,Conditional Pass
+P1,KL-00279,A,2,3,4,3,3,Conditional Pass
+P1,KL-00300,A,3,2,4,2,3,Conditional Pass
+P1,KL-00313,A,4,3,4,2,3,Conditional Pass
+P1,KL-00319,A,2,2,3,2,2,Conditional Pass
+P1,KL-00347,A,3,3,4,3,3,Pass
+P1,KL-00361,A,3,3,4,2,3,Conditional Pass
+P1,KL-00387,A,2,2,3,2,2,Conditional Pass
+P1,KL-00399,A,2,3,4,3,3,Conditional Pass
+P1,KL-00464,A,2,2,3,3,2,Conditional Pass
+P1,KL-00189,A,2,3,4,3,3,Conditional Pass
+P1,KL-00244,A,4,3,4,2,4,Conditional Pass
+P1,KL-00269,A,3,3,4,2,3,Conditional Pass
+P1,KL-00196,B,4,3,4,3,4,Pass
+P1,KL-00160,B,2,3,4,3,2,Conditional Pass
+P1,KL-00135,B,4,3,4,3,3,Pass
+P1,KL-00197,B,4,3,4,3,3,Pass
+P1,KL-00378,B,2,2,4,3,2,Conditional Pass
+P1,KL-00328,B,3,3,4,3,3,Pass
+P1,KL-00042,B,2,3,3,3,2,Conditional Pass
+P1,KL-00271,B,2,2,4,3,2,Conditional Pass
+P1,KL-00438,B,2,3,3,3,3,Conditional Pass
+P1,KL-00468,B,3,3,3,3,3,Pass
+P1,KL-00494,B,3,2,3,2,3,Conditional Pass
+P1,KL-00506,B,2,2,3,2,3,Conditional Pass
+P1,KL-00050,B,3,3,3,3,2,Conditional Pass
+P1,KL-00051,B,3,2,3,2,3,Conditional Pass
+P1,KL-00112,B,3,2,3,2,3,Conditional Pass
+P1,KL-00116,B,4,3,4,3,3,Pass
+P1,KL-00127,B,4,3,4,4,3,Pass
+P1,KL-00161,B,3,2,4,3,3,Conditional Pass
+P1,KL-00183,B,3,2,4,2,3,Conditional Pass
+P1,KL-00188,B,3,3,4,4,3,Pass
+P1,KL-00240,B,2,2,3,2,3,Conditional Pass
+P1,KL-00243,B,2,3,3,3,2,Conditional Pass
+P1,KL-00251,B,2,2,4,2,2,Conditional Pass
+P1,KL-00281,B,3,2,4,2,3,Conditional Pass
+P1,KL-00288,B,3,3,4,3,3,Pass
+P1,KL-00324,B,3,3,4,3,3,Pass
+P1,KL-00329,B,2,2,3,3,3,Conditional Pass
+P1,KL-00356,B,3,2,4,2,3,Conditional Pass
+P1,KL-00426,B,4,2,3,4,3,Conditional Pass
+P1,KL-00429,B,3,2,3,2,3,Conditional Pass
+P1,KL-00445,B,3,3,3,3,3,Pass
+P1,KL-00450,B,1,2,1,1,1,Rework
+P1,KL-00484,B,2,2,3,3,3,Conditional Pass
+P1,KL-00004,B,3,3,3,2,3,Conditional Pass
+P1,KL-00011,B,3,2,3,3,3,Conditional Pass
+P1,KL-00012,B,2,2,3,3,3,Conditional Pass
+P1,KL-00045,B,1,2,1,1,1,Rework
+P1,KL-00065,B,3,2,3,2,3,Conditional Pass
+P1,KL-00067,B,2,2,3,3,3,Conditional Pass
+P1,KL-00073,B,3,2,3,2,3,Conditional Pass
+P1,KL-00089,B,3,2,3,1,3,Rework
+P1,KL-00095,B,1,2,2,2,2,Rework
+P1,KL-00108,B,3,2,3,1,3,Rework
+P1,KL-00133,B,2,2,4,3,3,Conditional Pass
+P1,KL-00174,B,1,2,2,2,2,Rework
+P1,KL-00175,B,2,2,2,3,3,Conditional Pass
+P1,KL-00176,B,2,2,4,3,2,Conditional Pass
+P1,KL-00213,B,2,2,3,3,3,Conditional Pass
+P1,KL-00231,B,2,2,4,3,2,Conditional Pass
+P1,KL-00259,B,4,2,4,3,4,Conditional Pass
+P1,KL-00270,B,2,2,4,2,2,Conditional Pass
+P1,KL-00274,B,4,2,4,2,3,Conditional Pass
+P1,KL-00276,B,2,2,3,2,3,Conditional Pass
+P1,KL-00301,B,3,2,4,3,3,Conditional Pass
+P1,KL-00317,B,4,2,4,3,4,Conditional Pass
+P1,KL-00325,B,2,2,3,2,3,Conditional Pass
+P1,KL-00327,B,2,2,3,3,3,Conditional Pass
+P1,KL-00333,B,2,2,3,2,2,Conditional Pass
+P1,KL-00357,B,2,2,4,3,3,Conditional Pass
+P1,KL-00359,B,3,2,4,3,3,Conditional Pass
+P1,KL-00370,B,2,2,4,3,2,Conditional Pass
+P1,KL-00388,B,2,2,4,2,3,Conditional Pass
+P1,KL-00403,B,3,2,3,2,3,Conditional Pass
+P1,KL-00434,B,2,2,3,2,3,Conditional Pass
+P1,KL-00463,B,2,2,3,2,3,Conditional Pass
+P1,KL-00471,B,2,2,3,4,2,Conditional Pass
+P1,KL-00475,B,2,2,3,2,3,Conditional Pass
+P1,KL-00509,B,2,2,3,1,3,Rework
+P1,KL-00513,B,2,2,3,1,3,Rework
+P2,KL-00305,A,2,3,4,2,2,Conditional Pass
+P2,KL-00427,A,4,4,3,4,3,Pass
+P2,KL-00459,A,2,3,3,4,2,Conditional Pass
+P2,KL-00323,A,4,4,3,4,3,Pass
+P2,KL-00205,A,2,3,4,3,4,Conditional Pass
+P2,KL-00342,A,4,4,4,4,3,Pass
+P2,KL-00339,A,4,4,4,4,3,Pass
+P2,KL-00148,A,4,3,4,4,3,Pass
+P2,KL-00154,A,3,3,4,2,3,Conditional Pass
+P2,KL-00295,A,3,3,4,2,3,Conditional Pass
+P2,KL-00275,A,4,3,3,2,3,Conditional Pass
+P2,KL-00367,A,3,3,4,3,3,Pass
+P2,KL-00041,A,3,3,4,3,4,Pass
+P2,KL-00122,A,4,4,4,4,3,Pass
+P2,KL-00018,A,4,3,3,2,4,Conditional Pass
+P2,KL-00343,A,4,3,4,3,4,Pass
+P2,KL-00383,A,3,3,4,3,3,Pass
+P2,KL-00381,A,3,3,4,3,4,Pass
+P2,KL-00110,A,3,3,4,2,4,Conditional Pass
+P2,KL-00021,A,1,1,1,1,1,Rework
+P2,KL-00467,A,3,3,3,3,4,Pass
+P2,KL-00250,A,3,3,4,3,4,Pass
+P2,KL-00126,A,2,3,4,3,2,Conditional Pass
+P2,KL-00015,A,4,3,4,3,4,Pass
+P2,KL-00382,A,2,3,3,3,3,Conditional Pass
+P2,KL-00485,A,3,3,3,3,3,Pass
+P2,KL-00149,A,3,3,3,3,4,Pass
+P2,KL-00444,A,4,3,4,3,3,Pass
+P2,KL-00466,A,3,3,3,4,4,Pass
+P2,KL-00278,A,2,3,3,3,3,Conditional Pass
+P2,KL-00355,A,3,3,4,3,3,Pass
+P2,KL-00257,A,3,4,4,3,4,Pass
+P2,KL-00216,A,3,4,3,3,3,Pass
+P2,KL-00118,A,3,3,3,2,3,Conditional Pass
+P2,KL-00034,A,3,3,3,3,3,Pass
+P2,KL-00495,A,3,3,3,3,3,Pass
+P2,KL-00220,A,4,3,4,2,3,Conditional Pass
+P2,KL-00393,A,2,3,2,3,3,Conditional Pass
+P2,KL-00321,A,4,3,3,3,3,Pass
+P2,KL-00150,A,2,2,3,3,3,Conditional Pass
+P2,KL-00242,A,3,2,4,2,3,Conditional Pass
+P2,KL-00267,A,2,2,3,2,2,Conditional Pass
+P2,KL-00006,A,3,3,3,2,3,Conditional Pass
+P2,KL-00464,A,2,2,3,3,2,Conditional Pass
+P2,KL-00319,A,2,2,3,2,2,Conditional Pass
+P2,KL-00228,A,3,3,3,3,3,Pass
+P2,KL-00172,A,3,2,3,3,3,Conditional Pass
+P2,KL-00063,A,1,3,2,2,2,Rework
+P2,KL-00022,A,4,3,4,3,3,Pass
+P2,KL-00191,A,3,2,4,3,3,Conditional Pass
+P2,KL-00143,A,2,2,4,3,2,Conditional Pass
+P2,KL-00192,A,4,2,3,3,3,Conditional Pass
+P2,KL-00184,A,2,2,3,2,3,Conditional Pass
+P2,KL-00493,A,1,2,2,1,2,Rework
+P2,KL-00375,A,2,2,3,3,3,Conditional Pass
+P2,KL-00251,B,2,2,4,2,2,Conditional Pass
+P2,KL-00196,B,4,3,4,3,3,Pass
+P2,KL-00213,B,2,2,3,3,3,Conditional Pass
+P2,KL-00378,B,2,2,3,3,2,Conditional Pass
+P2,KL-00301,B,3,2,4,3,3,Conditional Pass
+P2,KL-00183,B,3,2,4,2,3,Conditional Pass
+P2,KL-00494,B,3,3,3,2,3,Conditional Pass
+P2,KL-00004,B,3,3,3,2,3,Conditional Pass
+P2,KL-00174,B,1,3,2,2,2,Rework
+P2,KL-00050,B,3,2,3,3,2,Conditional Pass
+P2,KL-00450,B,1,2,1,1,1,Rework
+P2,KL-00468,B,3,3,3,3,3,Pass
+P2,KL-00359,B,3,2,4,3,3,Conditional Pass
+P2,KL-00328,B,3,3,4,3,3,Pass
+P2,KL-00513,B,2,2,3,1,3,Rework
+P2,KL-00445,B,3,2,3,3,3,Conditional Pass
+P2,KL-00333,B,2,2,3,3,2,Conditional Pass
+P2,KL-00012,B,2,3,3,3,3,Conditional Pass
+P2,KL-00327,B,2,3,3,3,3,Conditional Pass
+P2,KL-00176,B,2,2,4,3,2,Conditional Pass
+P2,KL-00127,B,3,2,4,4,3,Conditional Pass
+P2,KL-00011,B,3,2,3,3,3,Conditional Pass
+P2,KL-00108,B,3,3,3,1,3,Rework
+P2,KL-00426,B,4,2,3,4,3,Conditional Pass
+P2,KL-00271,B,2,2,3,3,2,Conditional Pass

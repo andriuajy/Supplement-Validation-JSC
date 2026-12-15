@@ -1,0 +1,21 @@
+{
+  "stratum_sizes_sentences": {
+    "C": 12026,
+    "U1": 33273,
+    "U2": 172413,
+    "U3": 219109
+  },
+  "sample_quota": {
+    "C": 80,
+    "U1": 60,
+    "U2": 30,
+    "U3": 30
+  },
+  "random_seed": 2026,
+  "sentences_matching_domain_keywords_per_stratum": {
+    "C": 11546,
+    "U1": 32122,
+    "U2": 172413,
+    "U3": 0
+  }
+}

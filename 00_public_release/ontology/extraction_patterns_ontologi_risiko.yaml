@@ -1,0 +1,246 @@
+# =============================================================================
+# ONTOLOGY CONFIGURATION FOR EXTRACTION - socio-legal risks of land acquisition
+# for National Strategic Projects (Bener Dam-Wadas case)
+# =============================================================================
+# Configuration used for candidate extraction and the semantic tests (Sections 2.3-2.5),
+# organised as Risk Source -> Risk Event -> Risk Impact, with responses, actors and
+# regulations. The synonym patterns are Indonesian because they match Indonesian text.
+#
+# Structure:
+#   - Each class has: id, label, induk (parent) and sinonim (synonym patterns, lower case).
+#   - Synonyms are simple regular expressions matched as whole words, e.g. "dijadwal(kan)? ulang".
+#   - A class without a parent is a root. Levels are computed automatically: root = 1.
+# =============================================================================
+
+meta:
+  nama: Ontologi Risiko Sosio-Legal Pengadaan Tanah (seed)
+  versi: "0.2-seed"
+  namespace: "http://example.org/risiko-pengadaan-tanah#"
+
+kelas:
+  - {id: Konsep_Risiko, label: Konsep Risiko Pengadaan Tanah}
+
+  # ------------------------------------------------------------------ RISK SOURCES
+  - {id: Sumber_Risiko, label: Risk Source, induk: Konsep_Risiko}
+  - {id: SR_Hukum, label: Sumber risiko hukum/prosedural, induk: Sumber_Risiko}
+  - id: SR_Dasar_Hukum_Dipersoalkan
+    label: Dasar hukum/prosedur dipersoalkan
+    induk: SR_Hukum
+    sinonim: ["cacat prosedur", "tidak sesuai prosedur", "maladministrasi", "dasar hukum", "izin penetapan lokasi", "penetapan lokasi digugat", "perpanjangan penlok"]
+  - id: SR_Status_Tanah
+    label: Status/kepemilikan tanah bermasalah
+    induk: SR_Hukum
+    sinonim: ["sengketa kepemilikan", "status tanah", "alas hak", "sertifikat ganda", "tanah ulayat", "tanah kas desa", "objek sengketa"]
+  - {id: SR_Ekonomi, label: Sumber risiko ekonomi, induk: Sumber_Risiko}
+  - id: SR_Nilai_Ganti_Kerugian
+    label: Nilai ganti kerugian dipersoalkan
+    induk: SR_Ekonomi
+    sinonim: ["nilai ganti (rugi|kerugian)", "harga tanah", "appraisal", "kjpp", "penilai publik", "ganti (rugi|untung) (terlalu )?(rendah|murah|kecil|tidak layak|tidak sesuai)", "nilai ugr", "besaran ganti", "harga (yang )?(murah|rendah)"]
+  - id: SR_Transisi_Ekonomi
+    label: Transisi/hilangnya penghidupan
+    induk: SR_Ekonomi
+    sinonim: ["transisi ekonomi", "mata pencaharian", "kehilangan pekerjaan", "penghidupan", "lahan pertanian"]
+  - {id: SR_Sosial, label: Sumber risiko sosial, induk: Sumber_Risiko}
+  - id: SR_Ketidakpercayaan
+    label: Ketidakpercayaan/intimidasi
+    induk: SR_Sosial
+    sinonim: ["tidak percaya", "ketidakpercayaan", "intimidasi", "tidak transparan", "kurang transparan", "tekanan"]
+  - id: SR_Partisipasi_Kurang
+    label: Partisipasi/sosialisasi kurang
+    induk: SR_Sosial
+    sinonim: ["tidak dilibatkan", "sosialisasi (kurang|minim)", "tanpa musyawarah", "minim partisipasi", "kurang partisipasi"]
+  - {id: SR_Lingkungan_Keselamatan, label: Sumber risiko lingkungan/keselamatan, induk: Sumber_Risiko}
+  - id: SR_Jarak_Aman
+    label: Jarak aman dipersoalkan
+    induk: SR_Lingkungan_Keselamatan
+    sinonim: ["jarak aman", "zona aman", "radius aman"]
+  - id: SR_Dampak_Tambang
+    label: Dampak penambangan/lingkungan
+    induk: SR_Lingkungan_Keselamatan
+    sinonim: ["penambangan", "tambang", "quarry", "kuari", "batuan andesit", "andesit", "kerusakan lingkungan", "merusak lingkungan", "lingkungan (jadi )?rusak", "perusakan alam", "sumber mata air", "ancaman bencana", "longsor"]
+  - {id: SR_Administratif, label: Sumber risiko administratif, induk: Sumber_Risiko}
+  - id: SR_Data_Pengadaan
+    label: Data inventarisasi/pengukuran bermasalah
+    induk: SR_Administratif
+    sinonim: ["data nominatif", "daftar nominatif", "inventarisasi", "salah ukur", "luas (tanah )?berbeda", "data (tidak|belum) (lengkap|sesuai)"]
+
+  # ------------------------------------------------------------------ RISK EVENTS
+  - {id: Peristiwa_Risiko, label: Risk Event, induk: Konsep_Risiko}
+  - {id: PR_Penolakan, label: Penolakan, induk: Peristiwa_Risiko}
+  - id: PR_Tolak_Ganti_Kerugian
+    label: Penolakan ganti kerugian/UGR
+    induk: PR_Penolakan
+    sinonim: ["menolak (menerima )?(ugr|uang ganti (rugi|kerugian|untung)|ganti (rugi|kerugian|untung))", "(tidak|belum|tak) (mau|bersedia|setuju) menerima (ugr|uang ganti|ganti)", "tolak ugr", "penolakan (ugr|ganti)", "menolak (nilai|besaran|harga) (ganti|ugr|tanah)", "protes ganti (rugi|untung)", "menolak konsinyasi"]
+  - id: PR_Tolak_Pelepasan_Tanah
+    label: Penolakan melepas/membebaskan tanah
+    induk: PR_Penolakan
+    sinonim: ["menolak (melepas(kan)?|menjual) (tanah|lahan)", "menolak (tanah|lahan)(nya)? dibebaskan", "menolak pembebasan (lahan|tanah)", "(enggan|tidak mau|belum mau) melepas(kan)? (tanah|lahan)", "bertahan (tidak|tak) mau (pindah|melepas)"]
+  - id: PR_Tolak_Pengukuran
+    label: Penolakan pengukuran
+    induk: PR_Penolakan
+    sinonim: ["menolak pengukuran", "tolak pengukuran", "menghalangi pengukuran", "penolakan pengukuran"]
+  - id: PR_Tolak_Proyek
+    label: Penolakan proyek/penambangan
+    induk: PR_Penolakan
+    sinonim: ["menolak (proyek|pembangunan|penambangan|tambang|rencana)", "penolakan (proyek|tambang|penambangan|warga)", "tolak tambang"]
+  - {id: PR_Keberatan_Sengketa, label: Keberatan dan sengketa, induk: Peristiwa_Risiko}
+  - id: PR_Keberatan
+    label: Pengajuan keberatan
+    induk: PR_Keberatan_Sengketa
+    sinonim: ["mengajukan keberatan", "surat keberatan", "keberatan"]
+  - id: PR_Gugatan
+    label: Gugatan hukum
+    induk: PR_Keberatan_Sengketa
+    sinonim: ["gugatan", "menggugat", "kasasi", "uji materi", "mengajukan banding"]
+  - {id: PR_Konflik, label: Konflik terbuka, induk: Peristiwa_Risiko}
+  - id: PR_Unjuk_Rasa
+    label: Unjuk rasa/protes
+    induk: PR_Konflik
+    sinonim: ["unjuk rasa", "demonstrasi", "(aksi )?demo(?![.\\w])", "berdemo", "aksi (warga|protes|penolakan|solidaritas)", "protes", "audiensi", "memblokir jalan"]
+  - id: PR_Bentrokan_Penangkapan
+    label: Bentrokan/penangkapan
+    induk: PR_Konflik
+    sinonim: ["bentrok(an)?", "ditangkap", "penangkapan", "diamankan", "ricuh", "kericuhan", "pengerahan aparat", "pengepungan", "dikepung", "kekerasan (aparat|polisi)", "tindakan represif", "dipukuli"]
+  - {id: PR_Gangguan_Proses, label: Gangguan proses pengadaan, induk: Peristiwa_Risiko}
+  - id: PR_Musyawarah_Gagal
+    label: Musyawarah tidak mencapai kesepakatan
+    induk: PR_Gangguan_Proses
+    sinonim: ["musyawarah (tidak|belum) (mencapai|tercapai)", "(tidak|belum) sepakat", "(tidak|belum) setuju", "tidak menyetujui", "deadlock", "musyawarah gagal", "(tidak|belum) ada kesepakatan", "menolak bentuk ganti kerugian"]
+
+  # ------------------------------------------------------------------ RISK IMPACTS
+  - {id: Dampak_Risiko, label: Risk Impact, induk: Konsep_Risiko}
+  - {id: DR_Proses, label: Dampak pada proses, induk: Dampak_Risiko}
+  - id: DR_Penjadwalan_Ulang
+    label: Penjadwalan ulang/penundaan kegiatan
+    induk: DR_Proses
+    sinonim: ["dijadwal(kan)? ulang", "penjadwalan ulang", "ditunda", "penundaan"]
+  - id: DR_Keterlambatan
+    label: Keterlambatan penyelesaian
+    induk: DR_Proses
+    sinonim: ["terlambat", "keterlambatan", "molor", "tertunda", "tidak sesuai (jadwal|target)", "bertambahnya waktu"]
+  - {id: DR_Hukum, label: Dampak hukum, induk: Dampak_Risiko}
+  - id: DR_Proses_Hukum
+    label: Berlanjut ke proses hukum/putusan
+    induk: DR_Hukum
+    sinonim: ["putusan", "dikabulkan", "proses hukum", "perkara", "dititipkan (di|ke) pengadilan"]
+  - {id: DR_Sosial, label: Dampak sosial, induk: Dampak_Risiko}
+  - id: DR_Konflik_Horizontal
+    label: Konflik horizontal/perpecahan warga
+    induk: DR_Sosial
+    sinonim: ["konflik (antar ?warga|horizontal)", "perpecahan", "terpecah", "pro dan kontra", "pro-kontra"]
+  - id: DR_Trauma_Keamanan
+    label: Trauma/rasa tidak aman
+    induk: DR_Sosial
+    sinonim: ["trauma", "rasa takut", "ketakutan", "luka-luka", "terluka", "mengalami luka", "takut (bersekolah|keluar rumah)"]
+  - {id: DR_Ekonomi, label: Dampak ekonomi, induk: Dampak_Risiko}
+  - id: DR_Biaya_Bertambah
+    label: Biaya bertambah
+    induk: DR_Ekonomi
+    sinonim: ["biaya (bertambah|membengkak)", "pembengkakan biaya", "kerugian negara", "biaya tambahan"]
+
+  # ------------------------------------------------------------------ RESPONSES / MITIGATION
+  - {id: Respons_Mitigasi, label: Respons dan mitigasi, induk: Konsep_Risiko}
+  - {id: RM_Dialogis, label: Respons dialogis, induk: Respons_Mitigasi}
+  - id: RM_Musyawarah_Ulang
+    label: Musyawarah ulang/mediasi
+    induk: RM_Dialogis
+    sinonim: ["musyawarah ulang", "musyawarah lanjutan", "mediasi", "dialog"]
+  - id: RM_Sosialisasi
+    label: Sosialisasi/pendampingan
+    induk: RM_Dialogis
+    sinonim: ["sosialisasi", "pendekatan persuasif", "pendampingan"]
+  - {id: RM_Teknis_Hukum, label: Respons teknis/hukum, induk: Respons_Mitigasi}
+  - id: RM_Konsinyasi
+    label: Konsinyasi ganti kerugian
+    induk: RM_Teknis_Hukum
+    sinonim: ["konsinyasi", "penitipan ganti"]
+  - id: RM_Verifikasi_Ulang
+    label: Pengukuran/verifikasi ulang
+    induk: RM_Teknis_Hukum
+    sinonim: ["pengukuran ulang", "verifikasi ulang", "pematokan", "pengukuran dan pematokan"]
+
+  # ------------------------------------------------------------------ ACTORS (gazetteer for entity recognition)
+  - {id: Aktor, label: Aktor, induk: Konsep_Risiko}
+  - {id: AK_Masyarakat, label: Aktor masyarakat, induk: Aktor}
+  - id: AK_Warga
+    label: Warga/pihak yang berhak
+    induk: AK_Masyarakat
+    klaim: Resident_Claim
+    sinonim: ["warga", "masyarakat", "pemilik tanah", "pihak yang berhak", "petani", "gempadewa"]
+  - id: AK_Masyarakat_Sipil
+    label: Organisasi masyarakat sipil
+    induk: AK_Masyarakat
+    klaim: CSO_Claim
+    sinonim: ["lbh( yogyakarta)?", "ylbhi", "walhi", "komnas ham", "kpa", "konsorsium pembaruan agraria", "ombudsman", "kontras", "amnesty"]
+  - {id: AK_Negara, label: Aktor negara, induk: Aktor}
+  - id: AK_Instansi_Pertanahan
+    label: Instansi pertanahan
+    induk: AK_Negara
+    klaim: Agency_Claim
+    sinonim: ["bpn( purworejo)?", "kantor pertanahan", "kementerian atr", "atr/bpn", "kanwil bpn", "pelaksana pengadaan tanah"]
+  - id: AK_Instansi_Teknis
+    label: Instansi teknis/pemrakarsa
+    induk: AK_Negara
+    klaim: Agency_Claim
+    sinonim: ["bbws( serayu opak)?", "balai besar wilayah sungai", "kementerian pupr", "pupr", "instansi yang memerlukan tanah"]
+  - id: AK_Pemerintah_Daerah
+    label: Pemerintah daerah
+    induk: AK_Negara
+    klaim: Agency_Claim
+    sinonim: ["gubernur", "pemprov", "pemerintah provinsi", "bupati", "pemkab", "pemerintah kabupaten", "kepala desa", "camat"]
+  - id: AK_Aparat
+    label: Aparat keamanan
+    induk: AK_Negara
+    klaim: Agency_Claim
+    sinonim: ["polisi", "kepolisian", "polda", "polres", "kapolda", "kapolres", "aparat", "tni"]
+  - id: AK_Peradilan
+    label: Lembaga peradilan
+    induk: AK_Negara
+    klaim: Judicial_Statement
+    sinonim: ["pengadilan( negeri)?", "ptun", "mahkamah agung", "majelis hakim", "hakim"]
+
+  # ------------------------------------------------------------------ REGULATIONS (matched by regex)
+  - {id: Regulasi, label: Regulasi, induk: Konsep_Risiko}
+  - {id: RG_UU, label: Undang-Undang, induk: Regulasi}
+  - {id: RG_PP, label: Peraturan Pemerintah, induk: Regulasi}
+  - {id: RG_Perpres, label: Peraturan Presiden, induk: Regulasi}
+  - {id: RG_Permen, label: Peraturan Menteri, induk: Regulasi}
+  - {id: RG_Keputusan, label: Keputusan/SK, induk: Regulasi}
+  - {id: RG_Putusan, label: Putusan pengadilan, induk: Regulasi}
+
+# -----------------------------------------------------------------------------
+# DOMAIN MARKERS - a candidate is accepted only when one of these markers occurs in
+# the surrounding sentences (within two sentences) or in the document title. This filters
+# out other news printed on the same page (e.g. "Pelaku Curanmor Ditangkap", motorbike thieves arrested).
+# -----------------------------------------------------------------------------
+penanda_domain: ["wadas", "bener", "bendungan", "waduk", "andesit", "quarry", "kuari", "tambang", "penambangan",
+  "pengadaan tanah", "pembebasan (lahan|tanah)", "pengukuran", "ganti (rugi|kerugian|untung)", "ugr", "konsinyasi",
+  "bpn", "pertanahan", "bbws", "lahan", "tanah", "penlok", "penetapan lokasi", "gempa ?dewa", "purworejo", "psn",
+  "proyek strategis", "musyawarah", "nominatif", "inventarisasi", "pihak yang berhak", "kepentingan umum"]
+
+# -----------------------------------------------------------------------------
+# RELATIONS (object properties) with domain and range - used by the conformity test
+# (U1, Section 2.5); cf. Table 1 and Han (2021).
+# -----------------------------------------------------------------------------
+relasi:
+  - {id: menyebabkan, domain: Sumber_Risiko, range: Peristiwa_Risiko, label: Risk Source menyebabkan Risk Event}
+  - {id: berdampak_pada, domain: Peristiwa_Risiko, range: Dampak_Risiko, label: Risk Event berdampak pada Risk Impact}
+  - {id: melibatkan_aktor, domain: Peristiwa_Risiko, range: Aktor, label: Risk Event melibatkan Aktor}
+  - {id: direspons_dengan, domain: Peristiwa_Risiko, range: Respons_Mitigasi, label: Risk Event direspons dengan mitigasi}
+  - {id: merujuk_regulasi, domain: Konsep_Risiko, range: Regulasi, label: elemen risiko merujuk regulasi}
+
+# -----------------------------------------------------------------------------
+# SIMILARITY PARAMETERS (Han, 2021, Eq. 4): alpha + beta + gamma = 1
+# Han (2021) does not fix the weights; equal weights are used, with a sensitivity test
+# (command: python sim_ontologi.py sensitivitas).
+# -----------------------------------------------------------------------------
+similarity:
+  alpha_jarak: 0.3333    # Sim1 - semantic distance (Wu-Palmer)
+  beta_hierarki: 0.3333  # Sim2 - hierarchy depth
+  gamma_overlap: 0.3334  # Sim3 - overlap of the paths to the root
+  # weights of the case attributes (case similarity = weighted mean of the similarity per attribute)
+  bobot_atribut:
+    Sumber_Risiko: 0.30
+    Peristiwa_Risiko: 0.40
+    Dampak_Risiko: 0.20
+    Aktor: 0.10

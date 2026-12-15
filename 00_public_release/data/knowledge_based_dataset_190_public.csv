@@ -1,0 +1,191 @@
+Risk_Instance_ID,Group_ID,Class_Label,Class_Label_Nama,f_SR_SR_Lingkungan_Keselamatan,f_DR_DR_Sosial,f_AK_AK_Negara,f_AK_AK_Masyarakat,f_SRCTYPE_Sekunder,f_konflik_klaim,f_SR_SR_Sosial,f_SR_SR_Hukum,f_SR_SR_Administratif,f_SR_SR_Ekonomi,f_DR_DR_Proses,f_DR_DR_Hukum,f_SRCTYPE_Primer,f_CLAIM_MEDIA,f_CLAIM_RES,f_CLAIM_GOV,f_CLAIM_CSO,f_CLAIM_JUD,f_CLAIM_LEG
+RI-KL-00005,DOC-01077,PR_Konflik,Konflik terbuka,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00011,DOC-01914,PR_Konflik,Konflik terbuka,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00012,DOC-01315,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0
+RI-KL-00015,DOC-01956,PR_Konflik,Konflik terbuka,0,1,1,1,1,0,1,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00020,DOC-01012,PR_Konflik,Konflik terbuka,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1
+RI-KL-00031,DOC-01034,PR_Konflik,Konflik terbuka,1,1,1,1,1,1,1,0,0,0,0,1,0,1,1,1,1,0,1
+RI-KL-00034,DOC-02151,PR_Konflik,Konflik terbuka,0,1,1,1,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00035,DOC-01696,PR_Konflik,Konflik terbuka,1,1,1,1,1,0,1,1,0,0,0,0,0,1,1,0,1,0,0
+RI-KL-00041,DOC-01029,PR_Konflik,Konflik terbuka,1,1,1,1,1,0,0,0,1,0,0,0,0,1,0,0,1,0,1
+RI-KL-00042,DOC-01692,PR_Konflik,Konflik terbuka,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+RI-KL-00050,DOC-02953,PR_Konflik,Konflik terbuka,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00053,DOC-01275,PR_Konflik,Konflik terbuka,1,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00057,DOC-04985,PR_Konflik,Konflik terbuka,1,0,0,1,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00065,DOC-05255,PR_Konflik,Konflik terbuka,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00067,DOC-02884,PR_Konflik,Konflik terbuka,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00072,DOC-01390,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00073,DOC-01398,PR_Konflik,Konflik terbuka,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00110,DOC-01639,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00116,DOC-01692,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,1,0,0,0,1,0,1,0,1,0,0,1,1,0
+RI-KL-00118,DOC-01265,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,0,0,1,0,1,0,1,0,0,0,0,0
+RI-KL-00120,DOC-01341,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,1,0,0,0,1,0,1,1,0,0,1,0
+RI-KL-00122,DOC-01330,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,1,0,0,0,1,0,1,1,1,1,1,0
+RI-KL-00124,DOC-01315,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,1,0,1,0,0,0,1,0,1,1,0,1,0,0
+RI-KL-00126,DOC-01752,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,1,0,0,0,1,0,1,0,1,0,0,0
+RI-KL-00128,DOC-01242,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,1,0,1,0,0,0,1,0,1,1,1,1,1,0
+RI-KL-00129,DOC-01303,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,1,0,1,0,0,0,1,0,1,1,0,1,1,0
+RI-KL-00132,DOC-01640,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0
+RI-KL-00133,DOC-01710,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,0,0,1,0,0,0,1,0,1,0,0,0,0,0
+RI-KL-00135,DOC-01886,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,0,0,1,0,1,0,1,0,0,0,1,0
+RI-KL-00142,DOC-01037,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,1,0,1,0,1,0,1,1,1,1,1,1
+RI-KL-00143,DOC-01708,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,1,0,0,0
+RI-KL-00146,DOC-01104,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00147,DOC-02103,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,1,0,1,0,0,0,1,0,1,1,1,1,1,0
+RI-KL-00148,DOC-01822,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,0,0,0,1,0,1,0,1,1,0,0
+RI-KL-00149,DOC-02149,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,0,1,0,1,0,0,0,0,1,0,1,0,1,0,0,0
+RI-KL-00150,DOC-00258,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,0,1,0,0,1,0,0,0,1,1,1,0,1,0,0,0
+RI-KL-00152,DOC-01727,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,1,0,0,0,1,0,1,0,1,1,0,1,1,0
+RI-KL-00154,DOC-01329,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,1,0,0,0,0,0,1,0,1,1,0,1,0,0
+RI-KL-00160,DOC-05052,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,1,0,0,0,1,0,1,0,0,1,0,0
+RI-KL-00161,DOC-01317,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+RI-KL-00163,DOC-02229,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,0,1,1,1,0,0,0,0,0,1,0,1,0,0,1,0,0
+RI-KL-00164,DOC-01335,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,0,0,0,1,0,1,1,0,0,0,0
+RI-KL-00172,DOC-03164,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+RI-KL-00173,DOC-01331,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,0,0,0,1,0,1,1,0,1,0,0
+RI-KL-00175,DOC-02589,PR_Konflik,Konflik terbuka,1,0,1,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+RI-KL-00176,DOC-02231,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+RI-KL-00178,DOC-03234,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,0,0,1,0,1,0,1,0,0,0,1,0
+RI-KL-00183,DOC-01137,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,0,1,0,0,1,0,0,0,1,0,1,0,0,0,0,0
+RI-KL-00184,DOC-02706,PR_Konflik,Konflik terbuka,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00185,DOC-01055,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,0,0,0,1,0,1,1,1,1,0,0
+RI-KL-00188,DOC-05816,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0
+RI-KL-00189,DOC-01929,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,0,1,0
+RI-KL-00191,DOC-03239,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+RI-KL-00192,DOC-03320,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00196,DOC-05816,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,0,0,0,1,0,0,1,0,0,1,0
+RI-KL-00197,DOC-05816,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0
+RI-KL-00205,DOC-01254,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,0,0,0,1,0,1,1,0,1,0,1
+RI-KL-00206,DOC-00103,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,1,1,0,0,0,1,1,1,1,1,0,0
+RI-KL-00208,DOC-00215,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,1,0,0,1,0,0,1,1,1,0,1,0,1,0
+RI-KL-00211,DOC-00324,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
+RI-KL-00212,DOC-00216,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,0,0,0,1,0,0,0,1,1,1,1,0,0,0
+RI-KL-00213,DOC-04550,PR_Konflik,Konflik terbuka,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+RI-KL-00216,DOC-00147,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
+RI-KL-00220,DOC-00125,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
+RI-KL-00221,DOC-00731,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
+RI-KL-00224,DOC-00130,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
+RI-KL-00225,DOC-00137,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,0,0,0,1,0,0,0,1,0,1,1,0,0,0
+RI-KL-00228,DOC-00798,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0,0
+RI-KL-00231,DOC-03782,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00233,DOC-01807,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,1,1,0,0,1,0,0,1,0,1,1,0,1,0,0
+RI-KL-00234,DOC-00816,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,1,0,0,0,0,0,1,0,0,1,0,0,1,0,0,0
+RI-KL-00235,DOC-00115,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,1,0
+RI-KL-00240,DOC-02708,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00242,DOC-03320,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,1,0,0,0,1,0,0,0,1,0,1,0,0,0
+RI-KL-00243,DOC-05816,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,1,0
+RI-KL-00244,DOC-00972,PR_Gangguan_Proses,Gangguan proses pengadaan,0,1,0,1,1,0,0,0,0,0,0,0,1,1,0,1,0,0,0
+RI-KL-00245,DOC-01021,PR_Gangguan_Proses,Gangguan proses pengadaan,1,1,1,1,1,0,1,0,0,1,0,1,0,1,1,1,1,0,0
+RI-KL-00247,DOC-01035,PR_Gangguan_Proses,Gangguan proses pengadaan,1,1,0,1,1,1,0,0,0,0,0,0,0,1,0,1,1,0,0
+RI-KL-00249,DOC-02768,PR_Gangguan_Proses,Gangguan proses pengadaan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00250,DOC-01682,PR_Gangguan_Proses,Gangguan proses pengadaan,1,0,1,1,1,0,0,0,0,1,0,0,0,1,1,1,0,0,0
+RI-KL-00251,DOC-05250,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+RI-KL-00255,DOC-04310,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+RI-KL-00257,DOC-00015,PR_Gangguan_Proses,Gangguan proses pengadaan,1,0,0,1,1,0,0,0,0,0,0,0,1,1,0,1,0,0,0
+RI-KL-00258,DOC-01275,PR_Gangguan_Proses,Gangguan proses pengadaan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00259,DOC-03597,PR_Gangguan_Proses,Gangguan proses pengadaan,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00260,DOC-03253,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,0,0,0,1,0,0,0,1,1,0,0,0,0
+RI-KL-00263,DOC-01466,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00267,DOC-01849,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00268,DOC-03141,PR_Gangguan_Proses,Gangguan proses pengadaan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+RI-KL-00269,DOC-01005,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,0,1,0,0,0,0,1,0,0,1,1,0,1,0,0,0
+RI-KL-00270,DOC-01614,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+RI-KL-00271,DOC-01088,PR_Gangguan_Proses,Gangguan proses pengadaan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00274,DOC-02695,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0
+RI-KL-00275,DOC-01220,PR_Gangguan_Proses,Gangguan proses pengadaan,1,1,0,1,1,1,0,0,0,1,0,0,0,1,1,1,1,0,0
+RI-KL-00276,DOC-02304,PR_Gangguan_Proses,Gangguan proses pengadaan,0,0,0,1,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00278,DOC-01263,PR_Penolakan,Penolakan,0,0,0,1,1,0,1,0,0,1,0,0,0,1,0,0,1,0,0
+RI-KL-00279,DOC-04406,PR_Penolakan,Penolakan,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+RI-KL-00281,DOC-03019,PR_Penolakan,Penolakan,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00288,DOC-01807,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00292,DOC-01067,PR_Penolakan,Penolakan,1,1,1,1,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00295,DOC-01080,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00301,DOC-02444,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00310,DOC-01672,PR_Penolakan,Penolakan,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00313,DOC-01055,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00315,DOC-01303,PR_Penolakan,Penolakan,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00317,DOC-05188,PR_Penolakan,Penolakan,0,0,0,1,1,0,0,1,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00319,DOC-01265,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00321,DOC-03790,PR_Penolakan,Penolakan,0,0,0,1,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0
+RI-KL-00322,DOC-01303,PR_Penolakan,Penolakan,1,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00323,DOC-01324,PR_Penolakan,Penolakan,1,1,1,1,1,0,0,0,0,0,0,0,0,1,0,1,1,0,0
+RI-KL-00324,DOC-01973,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00325,DOC-01303,PR_Penolakan,Penolakan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00326,DOC-02415,PR_Penolakan,Penolakan,1,0,0,1,1,1,0,0,0,0,0,0,0,1,1,1,1,1,0
+RI-KL-00327,DOC-02517,PR_Penolakan,Penolakan,1,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00328,DOC-01666,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00329,DOC-01315,PR_Penolakan,Penolakan,1,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00330,DOC-01306,PR_Penolakan,Penolakan,1,0,0,1,1,0,1,0,0,0,0,0,0,1,0,1,1,0,0
+RI-KL-00332,DOC-01421,PR_Penolakan,Penolakan,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00333,DOC-02166,PR_Penolakan,Penolakan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00334,DOC-01015,PR_Penolakan,Penolakan,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,0,1
+RI-KL-00338,DOC-01025,PR_Penolakan,Penolakan,1,1,1,1,1,1,1,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00339,DOC-01024,PR_Penolakan,Penolakan,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00341,DOC-02150,PR_Penolakan,Penolakan,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00342,DOC-01586,PR_Penolakan,Penolakan,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00343,DOC-01494,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00344,DOC-01428,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00346,DOC-03065,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00347,DOC-01541,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0
+RI-KL-00348,DOC-01802,PR_Penolakan,Penolakan,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00349,DOC-01029,PR_Penolakan,Penolakan,1,1,1,1,1,1,0,0,1,0,0,0,0,1,1,1,1,0,1
+RI-KL-00352,DOC-04112,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00355,DOC-03019,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00356,DOC-01835,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00357,DOC-04985,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00359,DOC-02542,PR_Penolakan,Penolakan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00361,DOC-03039,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00364,DOC-03598,PR_Penolakan,Penolakan,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00366,DOC-01741,PR_Penolakan,Penolakan,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1,0,1,0,0
+RI-KL-00367,DOC-01681,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,1,0,0,0,1,1,0,0,0,0
+RI-KL-00369,DOC-02229,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,1,0,0
+RI-KL-00370,DOC-02386,PR_Penolakan,Penolakan,0,0,1,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0
+RI-KL-00371,DOC-01314,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00372,DOC-02114,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,1,0,0
+RI-KL-00373,DOC-01334,PR_Penolakan,Penolakan,1,0,0,1,1,0,1,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00375,DOC-02204,PR_Penolakan,Penolakan,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00376,DOC-01229,PR_Penolakan,Penolakan,1,0,1,1,1,0,0,1,0,0,0,0,0,1,1,0,1,0,0
+RI-KL-00378,DOC-04557,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00381,DOC-01495,PR_Penolakan,Penolakan,1,0,1,1,1,1,0,0,0,0,0,1,0,1,1,1,0,0,0
+RI-KL-00382,DOC-01655,PR_Penolakan,Penolakan,0,0,0,1,1,0,0,0,0,1,0,0,0,1,0,1,0,0,0
+RI-KL-00383,DOC-01594,PR_Penolakan,Penolakan,1,0,1,1,1,1,1,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00385,DOC-02102,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00386,DOC-01229,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00387,DOC-01328,PR_Penolakan,Penolakan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00388,DOC-03725,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0
+RI-KL-00390,DOC-03126,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00391,DOC-02075,PR_Konflik,Konflik terbuka,1,1,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00393,DOC-01621,PR_Konflik,Konflik terbuka,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,1,0,0
+RI-KL-00395,DOC-01094,PR_Penolakan,Penolakan,1,0,1,1,1,0,1,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00399,DOC-03234,PR_Penolakan,Penolakan,0,0,0,0,1,1,0,0,1,0,0,0,0,1,0,0,1,0,0
+RI-KL-00403,DOC-01308,PR_Penolakan,Penolakan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00410,DOC-01053,PR_Penolakan,Penolakan,1,0,1,1,1,0,1,0,0,1,0,1,0,1,1,1,1,0,0
+RI-KL-00426,DOC-01303,PR_Konflik,Konflik terbuka,1,0,1,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00429,DOC-01973,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00434,DOC-03516,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00438,DOC-04090,PR_Konflik,Konflik terbuka,1,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00444,DOC-03265,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00445,DOC-03231,PR_Konflik,Konflik terbuka,1,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00447,DOC-03797,PR_Konflik,Konflik terbuka,1,1,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00449,DOC-01014,PR_Gangguan_Proses,Gangguan proses pengadaan,1,1,1,1,1,0,1,1,1,1,0,1,0,1,1,1,1,0,0
+RI-KL-00456,DOC-01312,PR_Konflik,Konflik terbuka,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00459,DOC-01586,PR_Konflik,Konflik terbuka,0,0,1,1,1,0,1,0,0,0,0,0,0,1,1,0,1,0,0
+RI-KL-00460,DOC-01494,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0,1,1,0,0
+RI-KL-00464,DOC-02125,PR_Konflik,Konflik terbuka,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,1,0,0
+RI-KL-00466,DOC-01612,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00467,DOC-01541,PR_Konflik,Konflik terbuka,1,0,1,0,1,1,0,0,0,0,0,0,0,1,0,1,1,0,0
+RI-KL-00468,DOC-04691,PR_Konflik,Konflik terbuka,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00469,DOC-01029,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,1,0,0,0
+RI-KL-00472,DOC-01454,PR_Keberatan_Sengketa,Keberatan dan sengketa,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0
+RI-KL-00473,DOC-01846,PR_Penolakan,Penolakan,1,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00475,DOC-01498,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00477,DOC-03021,PR_Konflik,Konflik terbuka,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00480,DOC-02358,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00484,DOC-02114,PR_Keberatan_Sengketa,Keberatan dan sengketa,0,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0
+RI-KL-00485,DOC-01335,PR_Konflik,Konflik terbuka,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0
+RI-KL-00490,DOC-01616,PR_Konflik,Konflik terbuka,1,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00492,DOC-01328,PR_Konflik,Konflik terbuka,0,0,0,1,1,0,1,0,0,0,0,0,0,1,1,0,0,0,0
+RI-KL-00494,DOC-03725,PR_Konflik,Konflik terbuka,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00495,DOC-03126,PR_Konflik,Konflik terbuka,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00506,DOC-01308,PR_Penolakan,Penolakan,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+RI-KL-00514,DOC-01012,PR_Konflik,Konflik terbuka,1,0,1,1,1,0,0,0,0,0,0,0,0,1,1,1,1,0,0

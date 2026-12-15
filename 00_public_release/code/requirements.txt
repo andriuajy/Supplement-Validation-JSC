@@ -1,0 +1,15 @@
+# Python packages imported by the scripts in this folder (Python 3.8 or later).
+# Versions were not pinned in the study; recent releases are expected to work.
+pandas
+numpy
+scipy            # shared_origin.py
+openpyxl         # Excel input and output
+PyYAML           # ontology configuration
+rdflib           # OWL knowledge graph
+# Text extraction (tahap1_extract_corpus_v25.py) only:
+PyMuPDF          # PDF text and page images
+Pillow
+opencv-python
+pytesseract      # also needs the Tesseract OCR program with Indonesian language data
+python-docx
+pywin32; sys_platform == "win32"   # optional: .doc conversion through Microsoft Word (LibreOffice is the alternative)

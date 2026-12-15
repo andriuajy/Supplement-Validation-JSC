@@ -1,0 +1,201 @@
+sample_no,stratum,segment_id,sentence_in_segment,source_category,domain_keyword_match,label_reports_risk_event
+1,U3,S-BO-1052-S0014,1,online news,0,0
+2,U1,S-BO-2337-S0013,3,online news,1,1
+3,U2,S-BO-2632-S0008,3,online news,1,0
+4,U3,P-DPT-0972-S0090,7,land acquisition document,0,0
+5,U1,S-BO-3645-S0015,1,online news,1,0
+6,U2,S-BO-0416-S0003,2,online news,1,0
+7,C,S-BO-4147-S0006,1,online news,1,1
+8,C,S-BO-3156-S0009,3,online news,1,1
+9,C,S-BO-3954-S0008,2,online news,1,1
+10,U2,P-DPT-0048-S0018,7,land acquisition document,1,0
+11,C,S-BO-3494-S0010,1,online news,1,1
+12,C,S-BO-4342-S0007,2,online news,1,1
+13,U3,P-DPT-0412-S0023,1,land acquisition document,0,0
+14,U3,S-BO-0672-S0021,1,online news,0,0
+15,U3,P-DPT-0324-S0088,3,land acquisition document,0,0
+16,C,S-BO-2412-S0005,1,online news,0,1
+17,C,S-BO-1309-S0013,2,online news,1,0
+18,U1,S-LK-0003-S0185,2,civil-society report (KPA),1,0
+19,U3,P-DPT-0885-S0046,3,land acquisition document,0,0
+20,C,S-BO-0620-S0015,2,online news,1,1
+21,C,S-BO-3744-S0013,2,online news,1,1
+22,C,S-BO-4293-S0006,4,online news,1,1
+23,U3,P-DPT-0354-S0091,12,land acquisition document,0,0
+24,C,S-BO-3465-S0005,1,online news,1,1
+25,C,S-BO-0160-S0009,2,online news,1,0
+26,C,S-BO-2420-S0007,1,online news,1,1
+27,U1,S-BO-4399-S0011,1,online news,1,1
+28,U2,S-BO-3807-S0003,2,online news,1,0
+29,C,S-BO-2564-S0011,3,online news,1,1
+30,U3,P-DPT-0870-S0118,1,land acquisition document,0,0
+31,C,S-BO-3483-S0002,1,online news,1,1
+32,U3,S-BO-1926-S0028,2,online news,0,0
+33,C,S-BO-3644-S0008,2,online news,1,1
+34,U1,S-BO-2046-S0007,1,online news,1,1
+35,C,S-BO-2851-S0007,2,online news,1,1
+36,C,P-DPT-0380-S0107,1,land acquisition document,1,1
+37,U2,S-BO-0332-S0023,1,online news,1,0
+38,U2,S-BO-0161-S0003,2,online news,1,0
+39,U1,S-BO-0878-S0007,1,online news,1,0
+40,U1,S-BO-4147-S0004,1,online news,1,0
+41,U2,S-BO-2796-S0019,1,online news,1,0
+42,U2,P-DPT-0666-S0008,4,land acquisition document,1,0
+43,C,S-BO-2578-S0015,5,online news,1,1
+44,U3,S-BO-3949-S0029,4,online news,0,0
+45,U3,P-DPT-0827-S0107,2,land acquisition document,0,0
+46,U1,S-BO-2069-S0012,2,online news,1,0
+47,C,S-BO-2155-S0036,1,online news,1,1
+48,C,S-BO-0044-S0015,1,online news,1,1
+49,C,S-BO-3221-S0013,1,online news,1,1
+50,C,S-BO-2616-S0011,1,online news,0,1
+51,U1,S-BO-4267-S0016,1,online news,1,1
+52,U2,S-BO-1710-S0007,2,online news,1,0
+53,U3,S-BO-2541-S0016,3,online news,0,0
+54,C,S-BO-0416-S0011,2,online news,1,1
+55,C,S-BO-1941-S0013,2,online news,1,0
+56,C,S-BO-4456-S0021,1,online news,1,1
+57,U2,S-BO-3305-S0006,1,online news,1,0
+58,C,S-BO-1725-S0002,2,online news,1,0
+59,U1,S-BO-0217-S0005,2,online news,1,1
+60,U3,P-DPT-0824-S0031,1,land acquisition document,0,0
+61,C,S-BO-3254-S0011,4,online news,1,1
+62,U2,S-BO-3313-S0013,2,online news,1,0
+63,U3,S-BO-0562-S0002,1,online news,0,0
+64,U1,S-BO-3763-S0021,1,online news,1,1
+65,C,S-BO-3751-S0008,4,online news,1,1
+66,U3,S-BO-0893-S0028,1,online news,0,0
+67,C,S-BO-3196-S0003,1,online news,1,1
+68,U3,P-DPT-0938-S0051,1,land acquisition document,0,0
+69,U1,S-BO-4468-S0001,1,online news,1,1
+70,U1,S-BO-3931-S0027,1,online news,1,0
+71,C,S-BO-2992-S0003,2,online news,1,1
+72,C,S-BO-0148-S0011,1,online news,1,1
+73,C,S-BO-3279-S0013,1,online news,1,1
+74,U3,S-BO-0387-S0011,2,online news,0,0
+75,U2,P-DPT-0312-S0020,1,land acquisition document,1,0
+76,U1,P-DPT-0785-S0089,3,land acquisition document,1,0
+77,C,S-BO-1483-S0012,5,online news,1,0
+78,U1,S-BO-3918-S0001,1,online news,1,0
+79,U1,S-BO-3872-S0003,2,online news,1,0
+80,U1,S-BO-1365-S0004,1,online news,1,0
+81,U1,S-BO-0350-S0006,2,online news,1,0
+82,U3,S-PP-0013-S0557,1,court decision,0,0
+83,C,S-BO-3250-S0027,1,online news,1,0
+84,U3,P-DPT-0773-S0059,2,land acquisition document,0,0
+85,C,S-BO-2032-S0004,2,online news,1,1
+86,C,S-BO-0609-S0012,1,online news,1,1
+87,U1,S-BO-1396-S0032,2,online news,1,0
+88,U1,S-BO-0628-S0019,1,online news,1,1
+89,U1,S-BO-0405-S0004,3,online news,0,1
+90,U1,S-BO-0833-S0017,1,online news,0,1
+91,U1,S-BO-1238-S0035,1,online news,1,1
+92,C,S-BO-3856-S0006,2,online news,1,1
+93,U2,S-BO-4433-S0004,2,online news,1,0
+94,C,S-PP-0010-S0175,1,court decision,1,0
+95,C,S-BO-0589-S0011,1,online news,1,1
+96,U2,S-BO-3836-S0012,1,online news,1,0
+97,U2,P-DPT-0862-S0064,1,land acquisition document,1,0
+98,U2,S-BO-1622-S0004,1,online news,1,0
+99,U3,P-DPT-0520-S0017,4,land acquisition document,0,0
+100,C,S-BO-2747-S0012,3,online news,1,1
+101,U1,S-BO-4245-S0008,1,online news,1,1
+102,U1,S-BO-0791-S0012,3,online news,1,1
+103,C,S-BO-2111-S0014,1,online news,1,1
+104,U1,S-BO-4525-S0006,3,online news,1,0
+105,C,S-BO-4090-S0005,2,online news,1,1
+106,U1,S-BO-4613-S0021,1,online news,1,0
+107,U3,S-BO-4453-S0024,1,online news,0,0
+108,U1,S-BO-2620-S0010,1,online news,1,0
+109,C,S-BO-2560-S0024,1,online news,0,1
+110,U1,S-BO-3642-S0014,1,online news,1,0
+111,U1,S-BO-4107-S0017,1,online news,1,1
+112,U3,P-DPT-0076-S0264,4,land acquisition document,0,0
+113,U1,S-BO-1968-S0028,1,online news,1,1
+114,C,S-BO-1320-S0007,5,online news,1,1
+115,C,S-BO-3086-S0006,4,online news,1,1
+116,C,S-BO-3079-S0002,2,online news,1,1
+117,C,S-BO-3088-S0003,1,online news,1,1
+118,U1,P-DPT-0290-S0086,3,land acquisition document,1,0
+119,U2,S-BO-0983-S0001,1,online news,1,0
+120,U1,S-BO-1725-S0003,2,online news,1,0
+121,C,S-BO-1509-S0014,3,online news,1,1
+122,U1,P-DPT-0975-S0130,11,land acquisition document,1,0
+123,U2,S-BO-2356-S0003,1,online news,1,0
+124,U3,S-BO-3018-S0008,5,online news,0,0
+125,U2,P-DPT-0972-S0007,1,land acquisition document,1,0
+126,C,S-BO-3249-S0005,3,online news,1,1
+127,U2,S-BO-4260-S0011,2,online news,1,0
+128,C,S-BO-2815-S0016,2,online news,1,1
+129,U1,S-BO-4156-S0011,3,online news,1,0
+130,U1,S-BO-4272-S0041,2,online news,1,0
+131,U1,S-BO-4149-S0019,1,online news,1,1
+132,C,S-BO-0535-S0012,1,online news,1,0
+133,C,S-BO-1959-S0015,2,online news,1,1
+134,U3,P-DPT-0076-S0225,1,land acquisition document,0,0
+135,C,S-BO-4508-S0003,2,online news,1,1
+136,C,S-BO-2780-S0002,1,online news,1,1
+137,C,S-BO-3316-S0004,1,online news,1,1
+138,U1,S-BO-1391-S0004,2,online news,0,1
+139,U1,S-BO-0316-S0010,8,online news,1,1
+140,C,S-BO-1163-S0009,2,online news,1,1
+141,U1,P-DPT-0581-S0137,3,land acquisition document,1,0
+142,U3,S-BO-4469-S0010,1,online news,0,0
+143,U2,S-BO-2835-S0003,3,online news,1,0
+144,U1,S-BO-3890-S0029,2,online news,1,1
+145,C,S-BO-1726-S0014,5,online news,1,1
+146,U1,S-BO-2004-S0047,1,online news,1,1
+147,C,S-BO-3552-S0011,2,online news,1,1
+148,U2,S-BO-3857-S0020,1,online news,1,1
+149,U1,S-BO-3331-S0015,2,online news,1,0
+150,U1,S-BO-3961-S0033,1,online news,1,0
+151,C,S-BO-3848-S0003,1,online news,1,1
+152,U3,P-DPT-0970-S0060,2,land acquisition document,0,0
+153,U1,S-BO-0575-S0003,1,online news,1,1
+154,U2,P-DPT-0450-S0056,4,land acquisition document,1,0
+155,C,S-BO-3619-S0003,1,online news,1,1
+156,U1,S-BO-1413-S0035,2,online news,1,0
+157,C,S-BO-0447-S0003,1,online news,1,0
+158,U1,S-BO-3240-S0004,1,online news,1,1
+159,U1,S-BO-4089-S0012,1,online news,1,1
+160,U1,S-BO-2008-S0046,1,online news,1,1
+161,C,S-BO-2416-S0005,1,online news,1,1
+162,U1,S-BO-2412-S0011,1,online news,1,0
+163,C,S-BO-0757-S0036,3,online news,1,1
+164,C,S-BO-0504-S0010,4,online news,1,1
+165,C,S-BO-2224-S0003,2,online news,1,1
+166,U1,S-BO-4074-S0026,1,online news,1,0
+167,C,S-BO-2177-S0039,1,online news,1,0
+168,U1,P-BAM-0005-S0006,2,deliberation minutes,1,0
+169,U3,P-DPT-0066-S0013,3,land acquisition document,0,0
+170,C,S-BO-2073-S0010,1,online news,1,1
+171,C,S-BO-0554-S0017,2,online news,1,1
+172,U1,S-BO-4406-S0010,2,online news,1,0
+173,C,S-BO-4133-S0005,1,online news,1,1
+174,U2,P-DPT-0683-S0009,2,land acquisition document,1,0
+175,U1,S-BO-2747-S0035,2,online news,1,0
+176,C,S-BO-3428-S0003,2,online news,1,0
+177,U1,S-BO-1953-S0014,3,online news,1,1
+178,U3,P-DPT-0263-S0084,1,land acquisition document,0,0
+179,C,S-BO-3602-S0020,1,online news,1,1
+180,C,S-BO-1744-S0013,3,online news,1,1
+181,U2,P-DPT-0605-S0088,1,land acquisition document,1,0
+182,C,S-BO-4563-S0003,1,online news,1,1
+183,C,S-BO-4018-S0005,1,online news,1,1
+184,U1,P-DPT-0575-S0057,1,land acquisition document,1,0
+185,U2,P-DPT-0562-S0064,11,land acquisition document,1,0
+186,C,S-BO-1440-S0015,1,online news,1,1
+187,U3,P-DPT-0194-S0020,3,land acquisition document,0,0
+188,U3,S-BO-1217-S0009,5,online news,0,0
+189,C,S-BO-0507-S0010,1,online news,1,1
+190,U2,P-DPT-0604-S0006,1,land acquisition document,1,0
+191,U1,S-BO-0366-S0007,1,online news,1,0
+192,U1,S-BO-4438-S0010,2,online news,1,0
+193,U2,S-BO-3953-S0026,1,online news,1,0
+194,U1,S-BO-4602-S0022,1,online news,1,1
+195,C,S-BO-1922-S0022,3,online news,1,1
+196,U1,P-DPT-0344-S0008,3,land acquisition document,1,0
+197,U2,S-BO-3702-S0011,2,online news,1,0
+198,C,S-BO-4599-S0011,2,online news,1,0
+199,C,S-BO-3372-S0018,3,online news,1,1
+200,U2,P-DPT-0595-S0003,1,land acquisition document,1,0
